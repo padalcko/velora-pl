@@ -89,10 +89,10 @@
       "markdownUrl": "https://velora-studio.pl/blog/index.md",
       "language": "pl",
       "topics": [
-        "Jak przygotować się do depilacji laserowej?",
+        "Dlaczego depilacja laserowa wymaga serii zabiegów?",
         "Dla kogo jest depilacja laserowa?",
         "Czym jest depilacja laserowa i jak działa?",
-        "Ile zabiegów depilacji laserowej potrzeba?",
+        "Jak przygotować się do depilacji laserowej?",
         "Szybka i komfortowa depilacja laserowa",
         "Bezpieczne usuwanie tatuażu laserem Nd:YAG"
       ],
@@ -134,25 +134,54 @@
     {
       "id": "https://velora-studio.pl/blog/ile-zabiegow/#webpage",
       "type": "article",
-      "title": "Ile zabiegów depilacji laserowej potrzeba?",
-      "description": "Częstotliwość wizyt i plan całej serii.",
+      "title": "Dlaczego depilacja laserowa wymaga serii zabiegów? Ile wizyt potrzeba, aby uzyskać trwałe efekty?",
+      "description": "Ile zabiegów depilacji laserowej potrzeba i co ile tygodni je wykonywać? Specjalistka VELORA wyjaśnia cykl wzrostu włosa, efekty i znaczenie regularności.",
       "canonicalUrl": "https://velora-studio.pl/blog/ile-zabiegow/",
       "markdownUrl": "https://velora-studio.pl/blog/ile-zabiegow/index.md",
       "language": "pl",
       "topics": [
-        "Ile wizyt zaplanować?",
-        "Jak często?",
-        "Ile trwa wizyta?",
-        "Po zakończeniu serii",
-        "Przeczytaj także"
+        "Najważniejsze informacje w skrócie",
+        "Dlaczego jeden zabieg depilacji laserowej nie wystarcza?",
+        "Jak fazy wzrostu włosa wpływają na depilację laserową?",
+        "Ile zabiegów depilacji laserowej potrzeba?",
+        "Co ile tygodni wykonywać depilację laserową?",
+        "Jakie efekty można zauważyć po pierwszej depilacji laserowej?",
+        "Jak rozpoznać, że depilacja laserowa działa?",
+        "Czy rodzaj lasera wpływa na liczbę zabiegów?"
       ],
       "relatedPages": [
+        "https://velora-studio.pl/",
         "https://velora-studio.pl/blog/",
-        "https://velora-studio.pl/blog/szybka-depilacja/",
+        "https://velora-studio.pl/blog/dla-kogo/",
+        "https://velora-studio.pl/blog/jak-dziala/",
+        "https://velora-studio.pl/blog/jak-przygotowac-sie/",
         "https://velora-studio.pl/cennik/",
-        "https://velora-studio.pl/kontakt/"
+        "https://velora-studio.pl/kontakt/",
+        "https://velora-studio.pl/technologia/"
       ],
-      "datePublished": "2026-11-30"
+      "datePublished": "2026-11-30",
+      "dateModified": "2026-11-30",
+      "author": {
+        "name": "Swietłana Matwiejewa",
+        "role": "Specjalistka depilacji laserowej",
+        "url": "https://velora-studio.pl/#swietlana-matwiejewa",
+        "image": "https://velora-studio.pl/assets/swietlana.webp"
+      },
+      "category": "Depilacja laserowa",
+      "keywords": [
+        "ile zabiegów depilacji laserowej potrzeba",
+        "depilacja laserowa co ile tygodni",
+        "seria zabiegów depilacji laserowej",
+        "fazy wzrostu włosa a depilacja laserowa",
+        "odstępy między zabiegami depilacji laserowej",
+        "zabiegi przypominające depilacji laserowej"
+      ],
+      "sources": [
+        "https://www.aad.org/public/cosmetic/hair-removal/laser-hair-removal-faqs",
+        "https://www.aad.org/public/cosmetic/hair-removal/laser-hair-removal-overview",
+        "https://www.plasticsurgery.org/cosmetic-procedures/laser-hair-removal",
+        "https://uihc.org/health-topics/laser-hair-removal"
+      ]
     },
     {
       "id": "https://velora-studio.pl/blog/jak-dziala/#webpage",

@@ -27,7 +27,13 @@ START, END = "<!-- VELORA SEO: generated -->", "<!-- /VELORA SEO -->"
 SKIP_TAGS = {"script", "style", "svg", "form", "iframe", "button", "dialog", "nav"}
 SKIP_CLASSES = {"cta", "strip", "switch", "round", "eyebrow"}
 VOID = set("area base br col embed hr img input link meta param source track wbr".split())
-ARTICLE_ORDER = ("jak-przygotowac-sie", "dla-kogo", "jak-dziala", "ile-zabiegow", "szybka-depilacja", "usuwanie-tatuazu")
+BLOG_CARD_AUTHORS = {
+    "jak-przygotowac-sie": "Olga Łyskowa",
+    "dla-kogo": "Olga Łyskowa",
+    "jak-dziala": "Olga Łyskowa",
+    "szybka-depilacja": "Olga Łyskowa",
+    "usuwanie-tatuazu": "Swietłana Matwiejewa",
+}
 
 
 class Node:
@@ -134,6 +140,22 @@ def page_record(path, source):
                 if match:
                     date = f"{match[3]}-{match[2]}-{match[1]}"
                     break
+    article_section = next((n for n in main.all("section") if n.has("article-page")), None)
+    author_section = next((n for n in main.all("aside") if n.has("article-author")), None)
+    published = next((n for n in main.all("time") if n.has("article-published")), None)
+    modified = next((n for n in main.all("time") if n.has("article-updated")), None)
+    if published:
+        date = published.attrs.get("datetime", date)
+    author = None
+    if author_section:
+        author = {"name": author_section.attrs["data-author-name"],
+                  "role": author_section.attrs["data-author-role"],
+                  "url": canonical_link(author_section.attrs["data-author-url"], absolute(route(path)))}
+        author_photo = find_one(author_section, "img")
+        if author_photo:
+            author["image"] = canonical_link(author_photo.attrs["src"], absolute(route(path)))
+    sources = next((n for n in main.all("section") if n.has("article-sources")), None)
+    citations = list(dict.fromkeys(n.attrs["href"] for n in sources.all("a"))) if sources else []
     path_route = route(path)
     kind = "article" if path_route.startswith("/blog/") and path_route != "/blog/" else (
         "blog" if path_route == "/blog/" else
@@ -142,7 +164,12 @@ def page_record(path, source):
     return dict(path=path, source=source, tree=tree, main=main, route=path_route,
                 url=absolute(path_route), md=absolute(path_route + "index.md"),
                 title=title, heading=headings[0].text(), description=description,
-                datePublished=date, kind=kind)
+                datePublished=date, dateModified=modified.attrs.get("datetime") if modified else None,
+                author=author, category=article_section.attrs.get("data-category") if article_section else None,
+                cardTitle=article_section.attrs.get("data-card-title") if article_section else None,
+                cardDescription=article_section.attrs.get("data-card-description") if article_section else None,
+                keywords=[v.strip() for v in article_section.attrs.get("data-keywords", "").split(",") if v.strip()]
+                if article_section else [], citations=citations, kind=kind)
 
 
 def breadcrumbs(page):
@@ -258,10 +285,27 @@ def schema(page, services):
     if page["kind"] == "article":
         article = {"@type": "BlogPosting", "@id": page["url"] + "#article",
                    "headline": page["heading"], "description": page["description"],
-                   "url": page["url"], "inLanguage": "pl", "mainEntityOfPage": {"@id": webpage["@id"]},
+                   "url": page["url"], "inLanguage": "pl-PL" if page["author"] else "pl",
+                   "mainEntityOfPage": {"@id": webpage["@id"]},
                    "isPartOf": {"@id": absolute("/blog/#blog")}, "publisher": {"@id": STUDIO}}
         if page["datePublished"]:
             article["datePublished"] = page["datePublished"]
+        if page["dateModified"]:
+            article["dateModified"] = page["dateModified"]
+        if page["category"]:
+            article["articleSection"] = page["category"]
+        if page["keywords"]:
+            article["keywords"] = page["keywords"]
+        if page["citations"]:
+            article["citation"] = page["citations"]
+        if page["author"]:
+            person = {"@type": "Person", "@id": page["author"]["url"],
+                      "name": page["author"]["name"], "jobTitle": page["author"]["role"],
+                      "url": page["author"]["url"], "worksFor": {"@id": STUDIO}}
+            if page["author"].get("image"):
+                person["image"] = page["author"]["image"]
+            graph.append(person)
+            article["author"] = {"@id": person["@id"]}
         graph.append(article)
     return {"@context": "https://schema.org", "@graph": graph}
 
@@ -296,20 +340,31 @@ def strip_generated(source):
 
 
 def article_listing(articles, blog_page):
-    ordered = sorted(articles, key=lambda p: (ARTICLE_ORDER.index(p["route"].strip("/").split("/")[-1])
-                                              if p["route"].strip("/").split("/")[-1] in ARTICLE_ORDER
-                                              else len(ARTICLE_ORDER), p["route"]))
+    # dateModified is set in source HTML only for a substantive editorial update.
+    ordered = sorted(articles, key=lambda p: (p["dateModified"] or p["datePublished"] or "",
+                                              bool(p["dateModified"])), reverse=True)
     rows = ['      <section class="blog-grid">']
-    for i, article in enumerate(ordered, 1):
+    for article in ordered:
+        slug = article["route"].strip("/").split("/")[-1]
         href = article["route"].removeprefix("/blog/") + "index.html"
-        date = article["datePublished"] or ""
+        date = article["dateModified"] or article["datePublished"] or ""
         date_pl = datetime.fromisoformat(date).strftime("%d.%m.%Y") if date else ""
-        rows += ["        <article>", f'          <span class="eyebrow">PORADNIK · {i:02d}</span>',
-                 f'          <h2><a href="{href}">{escape(article["heading"])}</a></h2>',
-                 f'          <p>{escape(article["description"])}</p>']
+        category = (article["category"] or "Poradnik").upper()
+        card_title = article["cardTitle"] or article["heading"]
+        card_description = article["cardDescription"] or article["description"]
+        rows += ["        <article>", f'          <span class="eyebrow">{escape(category)}</span>',
+                 f'          <h2><a href="{href}">{escape(card_title)}</a></h2>',
+                 f'          <p>{escape(card_description)}</p>',
+                 '          <div class="blog-card__footer">',
+                 '            <small class="blog-card__meta">']
+        author_name = article["author"]["name"] if article["author"] else BLOG_CARD_AUTHORS.get(slug)
+        if author_name:
+            rows.append(f'              <span class="blog-card__author">{escape(author_name)}</span>')
         if date_pl:
-            rows.append(f"          <small>{date_pl}</small>")
-        rows += [f'          <a class="text-link" href="{href}">Czytaj więcej ↗</a>',
+            rows.append(f'              <time datetime="{date}">{date_pl}</time>')
+        rows += ["            </small>",
+                 f'            <a class="text-link" href="{href}">Czytaj więcej ↗</a>',
+                 "          </div>",
                  "        </article>"]
     rows.append("      </section>")
     return "\n".join(rows)
@@ -357,18 +412,33 @@ def markdown_content(page):
             lines.append(node.text())
             return
         if node.tag in ("ul", "ol"):
+            items = []
             for i, item in enumerate((n for n in node.children if n.tag == "li"), 1):
                 value = re.sub(r"\s+", " ", inline(item, page["url"])).strip()
-                lines.append((f"{i}. " if node.tag == "ol" else "- ") + value)
+                items.append((f"{i}. " if node.tag == "ol" else "- ") + value)
+            if items:
+                if page["author"]:
+                    lines.append("\n".join(items))
+                else:
+                    lines.extend(items)
             return
         if node.tag == "table":
             rows = []
-            for row in node.all("tr"):
+            table_rows = list(node.all("tr"))
+            first = table_rows[0] if table_rows else None
+            headings = [n.text() for n in first.children if n.tag == "th"] if first else []
+            if first and len(headings) == len([n for n in first.children if n.tag in ("th", "td")]):
+                rows += ["| " + " | ".join(headings) + " |",
+                         "| " + " | ".join("---" for _ in headings) + " |"]
+                table_rows = table_rows[1:]
+            else:
+                rows += ["| Strefa | Cena |", "| --- | --- |"]
+            for row in table_rows:
                 cells = [n.text() for n in row.children if n.tag in ("th", "td")]
                 if cells:
                     rows.append("| " + " | ".join(cells) + " |")
             if rows:
-                lines.append("\n".join(["| Strefa | Cena |", "| --- | --- |"] + rows))
+                lines.append("\n".join(rows))
             return
         if node.tag == "a":
             if not node.has("button"):
@@ -397,6 +467,12 @@ def markdown(page):
                 f"Kanoniczny URL: {page['url']}", "Język: pl"]
     if page["datePublished"]:
         metadata.append(f"Data publikacji: {page['datePublished']}")
+    if page["dateModified"]:
+        metadata.append(f"Data aktualizacji: {page['dateModified']}")
+    if page["author"]:
+        metadata += [f"Autor: {page['author']['name']}", f"Rola: {page['author']['role']}"]
+    if page["category"]:
+        metadata.append(f"Kategoria: {page['category']}")
     body = markdown_content(page)
     return "\n".join(metadata) + "\n\n" + body
 
@@ -406,7 +482,10 @@ def sitemap(pages):
     ET.register_namespace("", ns)
     root = ET.Element(f"{{{ns}}}urlset")
     for page in pages:
-        ET.SubElement(ET.SubElement(root, f"{{{ns}}}url"), f"{{{ns}}}loc").text = page["url"]
+        item = ET.SubElement(root, f"{{{ns}}}url")
+        ET.SubElement(item, f"{{{ns}}}loc").text = page["url"]
+        if page["dateModified"]:
+            ET.SubElement(item, f"{{{ns}}}lastmod").text = page["dateModified"]
     ET.indent(root, space="  ")
     return '<?xml version="1.0" encoding="UTF-8"?>\n' + ET.tostring(root, encoding="unicode") + "\n"
 
@@ -430,7 +509,8 @@ def llms(pages, services):
         rows += ["", "## " + heading, ""]
         for path in routes:
             page = index[path]
-            rows.append(f"- [{page['heading']}]({page['url']}) — [Markdown]({page['md']})")
+            summary = f" — {page['description']}" if page["author"] else ""
+            rows.append(f"- [{page['heading']}]({page['url']}){summary} — [Markdown]({page['md']})")
     rows += ["", "## Pełne zasoby", "", f"- [llms-full.txt]({absolute('/llms-full.txt')})",
              f"- [ai-catalog.json]({absolute('/ai-catalog.json')})"]
     return "\n".join(rows) + "\n"
@@ -456,6 +536,16 @@ def catalog(pages, services):
                 "relatedPages": sorted(links)}
         if page["datePublished"]:
             item["datePublished"] = page["datePublished"]
+        if page["dateModified"]:
+            item["dateModified"] = page["dateModified"]
+        if page["author"]:
+            item["author"] = page["author"]
+        if page["category"]:
+            item["category"] = page["category"]
+        if page["keywords"]:
+            item["keywords"] = page["keywords"]
+        if page["citations"]:
+            item["sources"] = page["citations"]
         records.append(item)
     return {"schemaVersion": "1.0", "site": BASE, "business": {"name": CONFIG["name"],
             "id": STUDIO, "url": absolute("/"), "address": f"{CONFIG['streetAddress']}, {CONFIG['postalCode']} {CONFIG['addressLocality']}, Polska",
@@ -508,7 +598,10 @@ def outputs():
 def validate(pages, services):
     ns = {"s": "http://www.sitemaps.org/schemas/sitemap/0.9"}
     sitemap_tree = ET.parse(ROOT / "sitemap.xml")
-    sitemap_urls = [node.text for node in sitemap_tree.findall("s:url/s:loc", ns)]
+    sitemap_entries = sitemap_tree.findall("s:url", ns)
+    sitemap_urls = [node.find("s:loc", ns).text for node in sitemap_entries]
+    sitemap_dates = {node.find("s:loc", ns).text: node.findtext("s:lastmod", namespaces=ns)
+                     for node in sitemap_entries}
     expected_urls = [page["url"] for page in pages]
     assert sitemap_urls == expected_urls and len(set(sitemap_urls)) == len(sitemap_urls)
     data = json.loads((ROOT / "ai-catalog.json").read_text())
@@ -539,11 +632,26 @@ def validate(pages, services):
         schemas = [json.loads(n.raw()) for n in tree.all("script") if n.attrs.get("type") == "application/ld+json"]
         assert len(schemas) == 1 and schemas[0].get("@graph"), path
         assert not {"Review", "AggregateRating", "MedicalBusiness"} & {n.get("@type") for n in schemas[0]["@graph"]}, path
+        assert sitemap_dates[page["url"]] == page["dateModified"], path
         md_path = path.with_suffix(".md")
         md = md_path.read_text()
         assert f"Kanoniczny URL: {page['url']}" in md and "Język: pl" in md, md_path
         assert page["heading"] in md and "<header" not in md and "<footer" not in md, md_path
         assert "| --- | --- |" in md if page["kind"] == "cennik" else True
+        if page["author"]:
+            graph = schemas[0]["@graph"]
+            posting = next(n for n in graph if n.get("@type") == "BlogPosting")
+            person = next(n for n in graph if n.get("@type") == "Person")
+            assert posting["author"]["@id"] == person["@id"] == page["author"]["url"]
+            assert posting["datePublished"] == page["datePublished"]
+            assert posting["dateModified"] == page["dateModified"]
+            assert posting["citation"] == page["citations"]
+            assert page["author"]["name"] in md and "Data aktualizacji:" in md
+            for link in page["main"].all("a"):
+                href = link.attrs.get("href", "")
+                if href.startswith("../"):
+                    target = (path.parent / href.split("#", 1)[0]).resolve()
+                    assert target.exists(), (path, href)
     assert len(set(titles)) == len(titles) and len(set(descriptions)) == len(descriptions)
     assert all(record["markdownUrl"].startswith(BASE + "/") and
                (ROOT / urlsplit(record["markdownUrl"]).path.lstrip("/")).exists()

@@ -499,27 +499,32 @@ section {
   grid-template-columns: 1fr 2fr;
   gap: 40px;
 }
-.faq details {
+.faq details,
+.article-faq details {
   background: #fffaf4;
   border: 1px solid #e3d8c6;
   border-radius: 10px;
   margin-bottom: 10px;
   padding: 15px 20px;
 }
-.faq summary {
+.faq summary,
+.article-faq summary {
   list-style: none;
   display: flex;
   justify-content: space-between;
   gap: 15px;
 }
-.faq summary:after {
+.faq summary:after,
+.article-faq summary:after {
   content: "+";
   color: #98743e;
 }
-.faq details[open] summary:after {
+.faq details[open] summary:after,
+.article-faq details[open] summary:after {
   content: "−";
 }
-.faq details p {
+.faq details p,
+.article-faq details p {
   margin: 12px 0 0;
 }
 .cta {
@@ -904,10 +909,16 @@ textarea:focus-visible {
   max-width: 1320px;
   margin: auto;
 }
+@media (min-width: 651px) {
+  .blog-grid {
+    grid-auto-rows: 1fr;
+  }
+}
 .blog-grid article {
   display: flex;
   flex-direction: column;
   gap: 12px;
+  height: 100%;
 }
 .blog-grid h2 {
   font-size: clamp(23px, 2.1vw, 28px);
@@ -921,8 +932,18 @@ textarea:focus-visible {
 .blog-grid p {
   margin: 0 0 12px;
 }
-.blog-grid small {
+.blog-card__footer {
   margin-top: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+}
+.blog-card__meta {
+  min-height: 2.8em;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
 }
 .blog-grid .text-link {
   margin: 0;
@@ -947,6 +968,59 @@ textarea:focus-visible {
 }
 .article-page .eyebrow {
   margin-top: 28px;
+}
+.article-page .article-byline {
+  font-weight: 600;
+}
+.article-table {
+  max-width: 100%;
+  overflow-x: auto;
+  margin: 22px 0;
+}
+.article-table table {
+  min-width: 560px;
+}
+.article-table th,
+.article-table td {
+  padding: 10px 12px;
+  text-align: left;
+  white-space: normal;
+  vertical-align: top;
+}
+.article-author {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-top: 36px;
+  padding: 20px;
+  border: 1px solid #e3d8c6;
+  border-radius: 12px;
+  background: #fffaf4;
+}
+.article-author img {
+  width: 96px;
+  height: 120px;
+  flex: none;
+  object-fit: cover;
+  border-radius: 10px;
+}
+.article-author p {
+  margin: 0;
+}
+.article-sources .source-url {
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+@media (max-width: 480px) {
+  .article-author {
+    align-items: flex-start;
+    gap: 14px;
+    padding: 14px;
+  }
+  .article-author img {
+    width: 72px;
+    height: 90px;
+  }
 }
 .gallery + small,
 .gallery-grid + small {

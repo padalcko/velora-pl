@@ -30,7 +30,7 @@
 ## Artykuły
 
 - [Dla kogo jest depilacja laserowa?](https://velora-studio.pl/blog/dla-kogo/) — [Markdown](https://velora-studio.pl/blog/dla-kogo/index.md)
-- [Ile zabiegów depilacji laserowej potrzeba?](https://velora-studio.pl/blog/ile-zabiegow/) — [Markdown](https://velora-studio.pl/blog/ile-zabiegow/index.md)
+- [Dlaczego depilacja laserowa wymaga serii zabiegów? Ile wizyt potrzeba, aby uzyskać trwałe efekty?](https://velora-studio.pl/blog/ile-zabiegow/) — Ile zabiegów depilacji laserowej potrzeba i co ile tygodni je wykonywać? Specjalistka VELORA wyjaśnia cykl wzrostu włosa, efekty i znaczenie regularności. — [Markdown](https://velora-studio.pl/blog/ile-zabiegow/index.md)
 - [Czym jest depilacja laserowa i jak działa?](https://velora-studio.pl/blog/jak-dziala/) — [Markdown](https://velora-studio.pl/blog/jak-dziala/index.md)
 - [Jak przygotować się do depilacji laserowej?](https://velora-studio.pl/blog/jak-przygotowac-sie/) — [Markdown](https://velora-studio.pl/blog/jak-przygotowac-sie/index.md)
 - [Szybka i komfortowa depilacja laserowa](https://velora-studio.pl/blog/szybka-depilacja/) — [Markdown](https://velora-studio.pl/blog/szybka-depilacja/index.md)

@@ -6,19 +6,19 @@ Język: pl
 
 Wiedza o depilacji laserowej dla kobiet i mężczyzn.
 
-## Jak przygotować się do depilacji laserowej?
+## Dlaczego depilacja laserowa wymaga serii zabiegów?
 
-Praktyczny przewodnik przed pierwszą wizytą.
+Ile wizyt potrzeba, aby uzyskać trwałe efekty? Dowiedz się, jak cykl wzrostu włosów wpływa na skuteczność depilacji laserowej.
 
-30.11.2026
+Swietłana Matwiejewa 30.11.2026
 
-[Czytaj więcej ↗](https://velora-studio.pl/blog/jak-przygotowac-sie/)
+[Czytaj więcej ↗](https://velora-studio.pl/blog/ile-zabiegow/)
 
 ## Dla kogo jest depilacja laserowa?
 
 Kobiety, mężczyźni i indywidualna kwalifikacja.
 
-30.11.2026
+Olga Łyskowa 30.11.2026
 
 [Czytaj więcej ↗](https://velora-studio.pl/blog/dla-kogo/)
 
@@ -26,23 +26,23 @@ Kobiety, mężczyźni i indywidualna kwalifikacja.
 
 Poznaj zasadę działania lasera diodowego.
 
-30.11.2026
+Olga Łyskowa 30.11.2026
 
 [Czytaj więcej ↗](https://velora-studio.pl/blog/jak-dziala/)
 
-## Ile zabiegów depilacji laserowej potrzeba?
+## Jak przygotować się do depilacji laserowej?
 
-Częstotliwość wizyt i plan całej serii.
+Praktyczny przewodnik przed pierwszą wizytą.
 
-30.11.2026
+Olga Łyskowa 30.11.2026
 
-[Czytaj więcej ↗](https://velora-studio.pl/blog/ile-zabiegow/)
+[Czytaj więcej ↗](https://velora-studio.pl/blog/jak-przygotowac-sie/)
 
 ## Szybka i komfortowa depilacja laserowa
 
 Moc, optyka FAC, wielkość pola i chłodzenie.
 
-30.11.2026
+Olga Łyskowa 30.11.2026
 
 [Czytaj więcej ↗](https://velora-studio.pl/blog/szybka-depilacja/)
 
@@ -50,6 +50,6 @@ Moc, optyka FAC, wielkość pola i chłodzenie.
 
 Informacyjny przewodnik po technologii i ryzyku.
 
-30.11.2026
+Swietłana Matwiejewa 30.11.2026
 
 [Czytaj więcej ↗](https://velora-studio.pl/blog/usuwanie-tatuazu/)
