@@ -1,51 +1,99 @@
-"""Update the shared header and footer in the static pages."""
+"""Update the shared, readable header and footer in the static pages."""
+
 from pathlib import Path
+import json
 import re
 
 ROOT = Path(__file__).resolve().parent.parent
+CONFIG = json.loads((ROOT / "scripts/site-config.json").read_text())
+PHONE_LINK = "tel:+" + re.sub(r"\D", "", CONFIG["telephone"])
 PAGES = sorted(ROOT.rglob("index.html"))
-NAV = (("Strona główna", "index.html"), ("Cennik", "cennik/index.html"),
-       ("Technologia", "technologia/index.html"), ("Blog", "blog/index.html"),
-       ("Kontakt", "kontakt/index.html"))
+NAV = (
+    ("Strona główna", "index.html"),
+    ("Cennik", "cennik/index.html"),
+    ("Technologia", "technologia/index.html"),
+    ("Blog", "blog/index.html"),
+    ("Kontakt", "kontakt/index.html"),
+)
+
+
+def replace_block(source, tag, markup):
+    pattern = rf"(?P<indent>[ \t]*)<{tag}\b[^>]*>.*?</{tag}>"
+
+    def insert(match):
+        indent = match.group("indent")
+        return indent + markup.replace("\n", "\n" + indent)
+
+    source, count = re.subn(pattern, insert, source, count=1, flags=re.S)
+    if count != 1:
+        raise ValueError(f"Expected one {tag} element")
+    return source
 
 
 def render(page):
     prefix = "../" * (len(page.relative_to(ROOT).parts) - 1)
     home = prefix + "index.html"
     contact = prefix + "kontakt/index.html"
-    logo = f'<img src="{prefix}assets/logo.svg" alt="VELORA Laser &amp; Skin Studio" width="211" height="50"/>'
-    links = "".join(
-        f'<a href="{prefix}{path}"' +
-        (' aria-current="page"' if page == ROOT / path else '') +
-        f'>{label}</a>' for label, path in NAV
+    logo = (
+        f'<img src="{prefix}assets/logo.svg" alt="VELORA Laser &amp; Skin Studio" '
+        'width="211" height="50" />'
     )
-    header = (
-        '<header class="site-header">'
-        f'<a class="brand notranslate" translate="no" href="{home}">{logo}</a>'
-        f'<nav id="site-nav" aria-label="Nawigacja główna">{links}'
-        f'<a class="mobile-menu-booking" href="{contact}">Umów wizytę</a></nav>'
-        '<a class="header-phone" href="tel:+48501833129">+48 501 833 129</a>'
-        f'<a class="button header-booking" href="{contact}">Umów wizytę</a>'
-        '<button aria-expanded="false" aria-controls="site-nav" aria-label="Otwórz menu" class="menu-toggle" type="button">☰</button>'
-        '</header>'
+    current_page = (
+        "blog/index.html"
+        if page.parent.parent == ROOT / "blog"
+        else page.relative_to(ROOT).as_posix()
     )
-    footer = (
-        '<footer class="site-footer">'
-        f'<div class="footer-main"><div class="brand notranslate" translate="no">{logo}</div>'
-        '<div class="footer-contact">Jurija Gagarina 66, 54-620 Wrocław<br/>'
-        '<a href="tel:+48501833129">+48 501 833 129</a><br/>'
-        'Wizyty po wcześniejszym umówieniu.</div></div>'
-        '<div class="footer-bottom"><span>© 2026 VELORA Laser &amp; Skin Studio.</span>'
-        '<span>Projekt i realizacja: <a class="notranslate" translate="no" '
-        'href="https://raccoon-studio.com.ua/" target="_blank" '
-        'rel="noopener noreferrer">Raccoon SEO Studio</a></span></div>'
-        '</footer>'
+    links = "\n".join(
+        "    "
+        + f'<a href="{prefix}{path}"'
+        + (' aria-current="page"' if current_page == path else "")
+        + f">{label}</a>"
+        for label, path in NAV
+    )
+    header = "\n".join(
+        (
+            '<header class="site-header">',
+            f'  <a class="brand notranslate" translate="no" href="{home}">',
+            f"    {logo}",
+            "  </a>",
+            '  <nav id="site-nav" aria-label="Nawigacja główna">',
+            links,
+            f'    <a class="mobile-menu-booking" href="{contact}">Umów wizytę</a>',
+            "  </nav>",
+            f'  <a class="header-phone" href="{PHONE_LINK}">{CONFIG["telephone"]}</a>',
+            f'  <a class="button header-booking" href="{contact}">Umów wizytę</a>',
+            '  <button aria-expanded="false" aria-controls="site-nav" '
+            'aria-label="Otwórz menu" class="menu-toggle" type="button">☰</button>',
+            "</header>",
+        )
+    )
+    footer = "\n".join(
+        (
+            '<footer class="site-footer">',
+            '  <div class="footer-main">',
+            '    <div class="brand notranslate" translate="no">',
+            f"      {logo}",
+            "    </div>",
+            f'    <div class="footer-contact">{CONFIG["streetAddress"]}, '
+            f'{CONFIG["postalCode"]} {CONFIG["addressLocality"]}<br />'
+            f'<a href="{PHONE_LINK}">{CONFIG["telephone"]}</a><br />'
+            f'{CONFIG["bookingNotice"]}</div>',
+            "  </div>",
+            '  <div class="footer-bottom">',
+            '    <span>© 2026 VELORA Laser &amp; Skin Studio.</span>',
+            "    <span>",
+            "      Projekt i realizacja:",
+            '      <a class="notranslate" translate="no" '
+            'href="https://raccoon-studio.com.ua/" target="_blank" '
+            'rel="noopener noreferrer">Raccoon SEO Studio</a>',
+            "    </span>",
+            "  </div>",
+            "</footer>",
+        )
     )
     source = page.read_text()
-    source, header_count = re.subn(r'<header class="site-header">.*?</header>', header, source, count=1, flags=re.S)
-    source, footer_count = re.subn(r'<footer>.*?</footer>', footer, source, count=1, flags=re.S)
-    if (header_count, footer_count) != (1, 1):
-        raise ValueError(f"Expected one header and footer in {page}")
+    source = replace_block(source, "header", header)
+    source = replace_block(source, "footer", footer)
     page.write_text(source)
 
 

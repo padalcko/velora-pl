@@ -1,0 +1,16 @@
+node_modules/
+dist/
+build/
+coverage/
+vendor/
+**/vendor/**
+**/*.min.js
+**/*.min.css
+**/*.svg
+**/*.webp
+**/*.png
+**/*.jpg
+**/*.jpeg
+**/*.gif
+**/*.ico
+**/*.pdf

@@ -1,0 +1,42 @@
+# VELORA Laser & Skin Studio
+
+> Studio depilacji laserowej dla kobiet i mężczyzn we Wrocławiu. Wizyty po wcześniejszym umówieniu.
+
+## Kontakt
+
+- Adres: Jurija Gagarina 66, 54-620 Wrocław, Polska
+- Telefon: +48 501 833 129
+- Wizyty po wcześniejszym umówieniu.
+
+## Usługi i ceny
+
+- [Depilacja laserowa i aktualny cennik](https://velora-studio.pl/cennik/)
+- [Cennik w Markdown](https://velora-studio.pl/cennik/index.md)
+- Opublikowane pozycje cennika: 75.
+
+## Technologia
+
+- [Technologia LUMOS](https://velora-studio.pl/technologia/)
+- [Technologia w Markdown](https://velora-studio.pl/technologia/index.md)
+
+## Główne strony
+
+- [Gładka skóra na dłużej.](https://velora-studio.pl/) — [Markdown](https://velora-studio.pl/index.md)
+- [Cennik depilacji laserowej](https://velora-studio.pl/cennik/) — [Markdown](https://velora-studio.pl/cennik/index.md)
+- [Technologia LUMOS](https://velora-studio.pl/technologia/) — [Markdown](https://velora-studio.pl/technologia/index.md)
+- [Kontakt i rezerwacja wizyty](https://velora-studio.pl/kontakt/) — [Markdown](https://velora-studio.pl/kontakt/index.md)
+- [Blog VELORA](https://velora-studio.pl/blog/) — [Markdown](https://velora-studio.pl/blog/index.md)
+
+## Artykuły
+
+- [Dla kogo jest depilacja laserowa?](https://velora-studio.pl/blog/dla-kogo/) — [Markdown](https://velora-studio.pl/blog/dla-kogo/index.md)
+- [Ile zabiegów depilacji laserowej potrzeba?](https://velora-studio.pl/blog/ile-zabiegow/) — [Markdown](https://velora-studio.pl/blog/ile-zabiegow/index.md)
+- [Czym jest depilacja laserowa i jak działa?](https://velora-studio.pl/blog/jak-dziala/) — [Markdown](https://velora-studio.pl/blog/jak-dziala/index.md)
+- [Jak przygotować się do depilacji laserowej?](https://velora-studio.pl/blog/jak-przygotowac-sie/) — [Markdown](https://velora-studio.pl/blog/jak-przygotowac-sie/index.md)
+- [Szybka i komfortowa depilacja laserowa](https://velora-studio.pl/blog/szybka-depilacja/) — [Markdown](https://velora-studio.pl/blog/szybka-depilacja/index.md)
+- [Bezpieczne usuwanie tatuażu laserem Nd:YAG](https://velora-studio.pl/blog/usuwanie-tatuazu/) — [Markdown](https://velora-studio.pl/blog/usuwanie-tatuazu/index.md)
+
+## Pełne zasoby
+
+- [llms-full.txt](https://velora-studio.pl/llms-full.txt)
+- [ai-catalog.json](https://velora-studio.pl/ai-catalog.json)

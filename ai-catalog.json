@@ -1,0 +1,787 @@
+{
+  "schemaVersion": "1.0",
+  "site": "https://velora-studio.pl",
+  "business": {
+    "name": "VELORA Laser & Skin Studio",
+    "id": "https://velora-studio.pl/#studio",
+    "url": "https://velora-studio.pl/",
+    "address": "Jurija Gagarina 66, 54-620 Wrocław, Polska",
+    "telephone": "+48 501 833 129",
+    "bookingNotice": "Wizyty po wcześniejszym umówieniu."
+  },
+  "language": "pl",
+  "lastUpdated": "2026-11-30",
+  "pages": [
+    {
+      "id": "https://velora-studio.pl/#webpage",
+      "type": "home",
+      "title": "Gładka skóra na dłużej.",
+      "description": "Studio depilacji laserowej we Wrocławiu. Poznaj technologię LUMOS i cennik.",
+      "canonicalUrl": "https://velora-studio.pl/",
+      "markdownUrl": "https://velora-studio.pl/index.md",
+      "language": "pl",
+      "topics": [
+        "Piękno na Twoich zasadach.",
+        "Przestrzeń tylko dla Ciebie.",
+        "Odkryj nasze studio",
+        "Poznaj nasz zespół",
+        "Warto wiedzieć."
+      ],
+      "relatedPages": [
+        "https://velora-studio.pl/cennik/",
+        "https://velora-studio.pl/kontakt/",
+        "https://velora-studio.pl/technologia/"
+      ]
+    },
+    {
+      "id": "https://velora-studio.pl/cennik/#webpage",
+      "type": "cennik",
+      "title": "Cennik depilacji laserowej",
+      "description": "Ceny depilacji laserowej dla kobiet i mężczyzn oraz pakiety VELORA.",
+      "canonicalUrl": "https://velora-studio.pl/cennik/",
+      "markdownUrl": "https://velora-studio.pl/cennik/index.md",
+      "language": "pl",
+      "topics": [
+        "Kobiety",
+        "Mężczyźni",
+        "Pakiety VELORA"
+      ],
+      "relatedPages": [
+        "https://velora-studio.pl/kontakt/"
+      ]
+    },
+    {
+      "id": "https://velora-studio.pl/technologia/#webpage",
+      "type": "technologia",
+      "title": "Technologia LUMOS",
+      "description": "Poznaj technologię depilacji laserowej LUMOS.",
+      "canonicalUrl": "https://velora-studio.pl/technologia/",
+      "markdownUrl": "https://velora-studio.pl/technologia/index.md",
+      "language": "pl",
+      "topics": [
+        "Technologia dopasowana do potrzeb"
+      ],
+      "relatedPages": [
+        "https://velora-studio.pl/kontakt/"
+      ]
+    },
+    {
+      "id": "https://velora-studio.pl/kontakt/#webpage",
+      "type": "kontakt",
+      "title": "Kontakt i rezerwacja wizyty",
+      "description": "Jurija Gagarina 66, Wrocław. Telefon +48 501 833 129. Wizyty po wcześniejszej rezerwacji.",
+      "canonicalUrl": "https://velora-studio.pl/kontakt/",
+      "markdownUrl": "https://velora-studio.pl/kontakt/index.md",
+      "language": "pl",
+      "topics": [
+        "Wrocław",
+        "Twój czas w VELORA",
+        "Jak do nas trafić?"
+      ],
+      "relatedPages": []
+    },
+    {
+      "id": "https://velora-studio.pl/blog/#webpage",
+      "type": "blog",
+      "title": "Blog VELORA",
+      "description": "Porady dotyczące przygotowania do depilacji laserowej i pielęgnacji skóry.",
+      "canonicalUrl": "https://velora-studio.pl/blog/",
+      "markdownUrl": "https://velora-studio.pl/blog/index.md",
+      "language": "pl",
+      "topics": [
+        "Jak przygotować się do depilacji laserowej?",
+        "Dla kogo jest depilacja laserowa?",
+        "Czym jest depilacja laserowa i jak działa?",
+        "Ile zabiegów depilacji laserowej potrzeba?",
+        "Szybka i komfortowa depilacja laserowa",
+        "Bezpieczne usuwanie tatuażu laserem Nd:YAG"
+      ],
+      "relatedPages": [
+        "https://velora-studio.pl/blog/dla-kogo/",
+        "https://velora-studio.pl/blog/ile-zabiegow/",
+        "https://velora-studio.pl/blog/jak-dziala/",
+        "https://velora-studio.pl/blog/jak-przygotowac-sie/",
+        "https://velora-studio.pl/blog/szybka-depilacja/",
+        "https://velora-studio.pl/blog/usuwanie-tatuazu/",
+        "https://velora-studio.pl/kontakt/"
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "id": "https://velora-studio.pl/blog/dla-kogo/#webpage",
+      "type": "article",
+      "title": "Dla kogo jest depilacja laserowa?",
+      "description": "Kobiety, mężczyźni i indywidualna kwalifikacja.",
+      "canonicalUrl": "https://velora-studio.pl/blog/dla-kogo/",
+      "markdownUrl": "https://velora-studio.pl/blog/dla-kogo/index.md",
+      "language": "pl",
+      "topics": [
+        "Kto może skorzystać?",
+        "Kolor skóry",
+        "Kiedy odroczyć wizytę?",
+        "Indywidualne potrzeby",
+        "Przeczytaj także"
+      ],
+      "relatedPages": [
+        "https://velora-studio.pl/blog/",
+        "https://velora-studio.pl/blog/jak-dziala/",
+        "https://velora-studio.pl/cennik/",
+        "https://velora-studio.pl/kontakt/"
+      ],
+      "datePublished": "2026-11-30"
+    },
+    {
+      "id": "https://velora-studio.pl/blog/ile-zabiegow/#webpage",
+      "type": "article",
+      "title": "Ile zabiegów depilacji laserowej potrzeba?",
+      "description": "Częstotliwość wizyt i plan całej serii.",
+      "canonicalUrl": "https://velora-studio.pl/blog/ile-zabiegow/",
+      "markdownUrl": "https://velora-studio.pl/blog/ile-zabiegow/index.md",
+      "language": "pl",
+      "topics": [
+        "Ile wizyt zaplanować?",
+        "Jak często?",
+        "Ile trwa wizyta?",
+        "Po zakończeniu serii",
+        "Przeczytaj także"
+      ],
+      "relatedPages": [
+        "https://velora-studio.pl/blog/",
+        "https://velora-studio.pl/blog/szybka-depilacja/",
+        "https://velora-studio.pl/cennik/",
+        "https://velora-studio.pl/kontakt/"
+      ],
+      "datePublished": "2026-11-30"
+    },
+    {
+      "id": "https://velora-studio.pl/blog/jak-dziala/#webpage",
+      "type": "article",
+      "title": "Czym jest depilacja laserowa i jak działa?",
+      "description": "Poznaj zasadę działania lasera diodowego.",
+      "canonicalUrl": "https://velora-studio.pl/blog/jak-dziala/",
+      "markdownUrl": "https://velora-studio.pl/blog/jak-dziala/index.md",
+      "language": "pl",
+      "topics": [
+        "Mechanizm działania",
+        "Dlaczego włosy odrastają?",
+        "Laser a IPL",
+        "Efekt i bezpieczeństwo",
+        "Przeczytaj także"
+      ],
+      "relatedPages": [
+        "https://velora-studio.pl/blog/",
+        "https://velora-studio.pl/blog/ile-zabiegow/",
+        "https://velora-studio.pl/cennik/",
+        "https://velora-studio.pl/kontakt/"
+      ],
+      "datePublished": "2026-11-30"
+    },
+    {
+      "id": "https://velora-studio.pl/blog/jak-przygotowac-sie/#webpage",
+      "type": "article",
+      "title": "Jak przygotować się do depilacji laserowej?",
+      "description": "Praktyczny przewodnik przed pierwszą wizytą.",
+      "canonicalUrl": "https://velora-studio.pl/blog/jak-przygotowac-sie/",
+      "markdownUrl": "https://velora-studio.pl/blog/jak-przygotowac-sie/index.md",
+      "language": "pl",
+      "topics": [
+        "Przed wizytą",
+        "W dniu zabiegu",
+        "Konsultacja i próba",
+        "Po wizycie",
+        "Przeczytaj także"
+      ],
+      "relatedPages": [
+        "https://velora-studio.pl/blog/",
+        "https://velora-studio.pl/blog/dla-kogo/",
+        "https://velora-studio.pl/cennik/",
+        "https://velora-studio.pl/kontakt/"
+      ],
+      "datePublished": "2026-11-30"
+    },
+    {
+      "id": "https://velora-studio.pl/blog/szybka-depilacja/#webpage",
+      "type": "article",
+      "title": "Szybka i komfortowa depilacja laserowa",
+      "description": "Moc, optyka FAC, wielkość pola i chłodzenie.",
+      "canonicalUrl": "https://velora-studio.pl/blog/szybka-depilacja/",
+      "markdownUrl": "https://velora-studio.pl/blog/szybka-depilacja/index.md",
+      "language": "pl",
+      "topics": [
+        "Co wpływa na szybkość?",
+        "Optyka FAC",
+        "Dwie funkcje chłodzenia",
+        "LUMOS i komfort",
+        "Przeczytaj także"
+      ],
+      "relatedPages": [
+        "https://velora-studio.pl/blog/",
+        "https://velora-studio.pl/blog/usuwanie-tatuazu/",
+        "https://velora-studio.pl/cennik/",
+        "https://velora-studio.pl/kontakt/"
+      ],
+      "datePublished": "2026-11-30"
+    },
+    {
+      "id": "https://velora-studio.pl/blog/usuwanie-tatuazu/#webpage",
+      "type": "article",
+      "title": "Bezpieczne usuwanie tatuażu laserem Nd:YAG",
+      "description": "Informacyjny przewodnik po technologii i ryzyku.",
+      "canonicalUrl": "https://velora-studio.pl/blog/usuwanie-tatuazu/",
+      "markdownUrl": "https://velora-studio.pl/blog/usuwanie-tatuazu/index.md",
+      "language": "pl",
+      "topics": [
+        "Jak działa Nd:YAG?",
+        "Czy wystarczy jedna wizyta?",
+        "Ryzyko i kwalifikacja",
+        "Czy laser do depilacji nadaje się do tatuaży?",
+        "Przeczytaj także"
+      ],
+      "relatedPages": [
+        "https://velora-studio.pl/blog/",
+        "https://velora-studio.pl/blog/jak-przygotowac-sie/",
+        "https://velora-studio.pl/cennik/",
+        "https://velora-studio.pl/kontakt/"
+      ],
+      "datePublished": "2026-11-30"
+    }
+  ],
+  "services": [
+    {
+      "name": "Kobiety — Dekolt",
+      "description": "Cena za jeden zabieg: 350 zł.",
+      "price": 350,
+      "currency": "PLN",
+      "url": "https://velora-studio.pl/cennik/#kobiety"
+    },
+    {
+      "name": "Kobiety — Barki",
+      "description": "Cena za jeden zabieg: 350 zł.",
+      "price": 350,
+      "currency": "PLN",
+      "url": "https://velora-studio.pl/cennik/#kobiety"
+    },
+    {
+      "name": "Kobiety — Otoczki brodawek",
+      "description": "Cena za jeden zabieg: 250 zł.",
+      "price": 250,
+      "currency": "PLN",
+      "url": "https://velora-studio.pl/cennik/#kobiety"
+    },
+    {
+      "name": "Kobiety — Klatka piersiowa",
+      "description": "Cena za jeden zabieg: 400 zł.",
+      "price": 400,
+      "currency": "PLN",
+      "url": "https://velora-studio.pl/cennik/#kobiety"
+    },
+    {
+      "name": "Kobiety — Linia brzucha",
+      "description": "Cena za jeden zabieg: 350 zł.",
+      "price": 350,
+      "currency": "PLN",
+      "url": "https://velora-studio.pl/cennik/#kobiety"
+    },
+    {
+      "name": "Kobiety — Cały brzuch",
+      "description": "Cena za jeden zabieg: 450 zł.",
+      "price": 450,
+      "currency": "PLN",
+      "url": "https://velora-studio.pl/cennik/#kobiety"
+    },
+    {
+      "name": "Kobiety — Lędźwie",
+      "description": "Cena za jeden zabieg: 350 zł.",
+      "price": 350,
+      "currency": "PLN",
+      "url": "https://velora-studio.pl/cennik/#kobiety"
+    },
+    {
+      "name": "Kobiety — Górna część pleców",
+      "description": "Cena za jeden zabieg: 450 zł.",
+      "price": 450,
+      "currency": "PLN",
+      "url": "https://velora-studio.pl/cennik/#kobiety"
+    },
+    {
+      "name": "Kobiety — Całe plecy",
+      "description": "Cena za jeden zabieg: 750 zł.",
+      "price": 750,
+      "currency": "PLN",
+      "url": "https://velora-studio.pl/cennik/#kobiety"
+    },
+    {
+      "name": "Kobiety — Pośladki",
+      "description": "Cena za jeden zabieg: 450 zł.",
+      "price": 450,
+      "currency": "PLN",
+      "url": "https://velora-studio.pl/cennik/#kobiety"
+    },
+    {
+      "name": "Kobiety — Górna warga",
+      "description": "Cena za jeden zabieg: 250 zł.",
+      "price": 250,
+      "currency": "PLN",
+      "url": "https://velora-studio.pl/cennik/#kobiety"
+    },
+    {
+      "name": "Kobiety — Broda",
+      "description": "Cena za jeden zabieg: 290 zł.",
+      "price": 290,
+      "currency": "PLN",
+      "url": "https://velora-studio.pl/cennik/#kobiety"
+    },
+    {
+      "name": "Kobiety — Baki",
+      "description": "Cena za jeden zabieg: 250 zł.",
+      "price": 250,
+      "currency": "PLN",
+      "url": "https://velora-studio.pl/cennik/#kobiety"
+    },
+    {
+      "name": "Kobiety — Policzki",
+      "description": "Cena za jeden zabieg: 290 zł.",
+      "price": 290,
+      "currency": "PLN",
+      "url": "https://velora-studio.pl/cennik/#kobiety"
+    },
+    {
+      "name": "Kobiety — Okolica między brwiami",
+      "description": "Cena za jeden zabieg: 250 zł.",
+      "price": 250,
+      "currency": "PLN",
+      "url": "https://velora-studio.pl/cennik/#kobiety"
+    },
+    {
+      "name": "Kobiety — Uszy",
+      "description": "Cena za jeden zabieg: 250 zł.",
+      "price": 250,
+      "currency": "PLN",
+      "url": "https://velora-studio.pl/cennik/#kobiety"
+    },
+    {
+      "name": "Kobiety — Cała twarz",
+      "description": "Cena za jeden zabieg: 450 zł.",
+      "price": 450,
+      "currency": "PLN",
+      "url": "https://velora-studio.pl/cennik/#kobiety"
+    },
+    {
+      "name": "Kobiety — Szyja",
+      "description": "Cena za jeden zabieg: 350 zł.",
+      "price": 350,
+      "currency": "PLN",
+      "url": "https://velora-studio.pl/cennik/#kobiety"
+    },
+    {
+      "name": "Kobiety — Kark",
+      "description": "Cena za jeden zabieg: 250 zł.",
+      "price": 250,
+      "currency": "PLN",
+      "url": "https://velora-studio.pl/cennik/#kobiety"
+    },
+    {
+      "name": "Kobiety — Pachy",
+      "description": "Cena za jeden zabieg: 350 zł.",
+      "price": 350,
+      "currency": "PLN",
+      "url": "https://velora-studio.pl/cennik/#kobiety"
+    },
+    {
+      "name": "Kobiety — Dłonie i palce",
+      "description": "Cena za jeden zabieg: 250 zł.",
+      "price": 250,
+      "currency": "PLN",
+      "url": "https://velora-studio.pl/cennik/#kobiety"
+    },
+    {
+      "name": "Kobiety — Przedramiona",
+      "description": "Cena za jeden zabieg: 400 zł.",
+      "price": 400,
+      "currency": "PLN",
+      "url": "https://velora-studio.pl/cennik/#kobiety"
+    },
+    {
+      "name": "Kobiety — Ramiona",
+      "description": "Cena za jeden zabieg: 400 zł.",
+      "price": 400,
+      "currency": "PLN",
+      "url": "https://velora-studio.pl/cennik/#kobiety"
+    },
+    {
+      "name": "Kobiety — Całe ręce",
+      "description": "Cena za jeden zabieg: 650 zł.",
+      "price": 650,
+      "currency": "PLN",
+      "url": "https://velora-studio.pl/cennik/#kobiety"
+    },
+    {
+      "name": "Kobiety — Bikini klasyczne",
+      "description": "Cena za jeden zabieg: 350 zł.",
+      "price": 350,
+      "currency": "PLN",
+      "url": "https://velora-studio.pl/cennik/#kobiety"
+    },
+    {
+      "name": "Kobiety — Bikini głębokie",
+      "description": "Cena za jeden zabieg: 450 zł.",
+      "price": 450,
+      "currency": "PLN",
+      "url": "https://velora-studio.pl/cennik/#kobiety"
+    },
+    {
+      "name": "Kobiety — Szpara pośladkowa",
+      "description": "Cena za jeden zabieg: 250 zł.",
+      "price": 250,
+      "currency": "PLN",
+      "url": "https://velora-studio.pl/cennik/#kobiety"
+    },
+    {
+      "name": "Kobiety — Stopy i palce",
+      "description": "Cena za jeden zabieg: 250 zł.",
+      "price": 250,
+      "currency": "PLN",
+      "url": "https://velora-studio.pl/cennik/#kobiety"
+    },
+    {
+      "name": "Kobiety — Kolana",
+      "description": "Cena za jeden zabieg: 250 zł.",
+      "price": 250,
+      "currency": "PLN",
+      "url": "https://velora-studio.pl/cennik/#kobiety"
+    },
+    {
+      "name": "Kobiety — Łydki",
+      "description": "Cena za jeden zabieg: 450 zł.",
+      "price": 450,
+      "currency": "PLN",
+      "url": "https://velora-studio.pl/cennik/#kobiety"
+    },
+    {
+      "name": "Kobiety — Uda",
+      "description": "Cena za jeden zabieg: 650 zł.",
+      "price": 650,
+      "currency": "PLN",
+      "url": "https://velora-studio.pl/cennik/#kobiety"
+    },
+    {
+      "name": "Kobiety — Całe nogi",
+      "description": "Cena za jeden zabieg: 950 zł.",
+      "price": 950,
+      "currency": "PLN",
+      "url": "https://velora-studio.pl/cennik/#kobiety"
+    },
+    {
+      "name": "Mężczyźni — Barki",
+      "description": "Cena za jeden zabieg: 450 zł.",
+      "price": 450,
+      "currency": "PLN",
+      "url": "https://velora-studio.pl/cennik/#mezczyzni"
+    },
+    {
+      "name": "Mężczyźni — Otoczki brodawek",
+      "description": "Cena za jeden zabieg: 250 zł.",
+      "price": 250,
+      "currency": "PLN",
+      "url": "https://velora-studio.pl/cennik/#mezczyzni"
+    },
+    {
+      "name": "Mężczyźni — Klatka piersiowa",
+      "description": "Cena za jeden zabieg: 550 zł.",
+      "price": 550,
+      "currency": "PLN",
+      "url": "https://velora-studio.pl/cennik/#mezczyzni"
+    },
+    {
+      "name": "Mężczyźni — Linia brzucha",
+      "description": "Cena za jeden zabieg: 350 zł.",
+      "price": 350,
+      "currency": "PLN",
+      "url": "https://velora-studio.pl/cennik/#mezczyzni"
+    },
+    {
+      "name": "Mężczyźni — Cały brzuch",
+      "description": "Cena za jeden zabieg: 500 zł.",
+      "price": 500,
+      "currency": "PLN",
+      "url": "https://velora-studio.pl/cennik/#mezczyzni"
+    },
+    {
+      "name": "Mężczyźni — Lędźwie",
+      "description": "Cena za jeden zabieg: 450 zł.",
+      "price": 450,
+      "currency": "PLN",
+      "url": "https://velora-studio.pl/cennik/#mezczyzni"
+    },
+    {
+      "name": "Mężczyźni — Górna część pleców",
+      "description": "Cena za jeden zabieg: 650 zł.",
+      "price": 650,
+      "currency": "PLN",
+      "url": "https://velora-studio.pl/cennik/#mezczyzni"
+    },
+    {
+      "name": "Mężczyźni — Całe plecy",
+      "description": "Cena za jeden zabieg: 1150 zł.",
+      "price": 1150,
+      "currency": "PLN",
+      "url": "https://velora-studio.pl/cennik/#mezczyzni"
+    },
+    {
+      "name": "Mężczyźni — Pośladki",
+      "description": "Cena za jeden zabieg: 550 zł.",
+      "price": 550,
+      "currency": "PLN",
+      "url": "https://velora-studio.pl/cennik/#mezczyzni"
+    },
+    {
+      "name": "Mężczyźni — Górna warga",
+      "description": "Cena za jeden zabieg: 250 zł.",
+      "price": 250,
+      "currency": "PLN",
+      "url": "https://velora-studio.pl/cennik/#mezczyzni"
+    },
+    {
+      "name": "Mężczyźni — Broda",
+      "description": "Cena za jeden zabieg: 350 zł.",
+      "price": 350,
+      "currency": "PLN",
+      "url": "https://velora-studio.pl/cennik/#mezczyzni"
+    },
+    {
+      "name": "Mężczyźni — Baki",
+      "description": "Cena za jeden zabieg: 250 zł.",
+      "price": 250,
+      "currency": "PLN",
+      "url": "https://velora-studio.pl/cennik/#mezczyzni"
+    },
+    {
+      "name": "Mężczyźni — Policzki",
+      "description": "Cena za jeden zabieg: 350 zł.",
+      "price": 350,
+      "currency": "PLN",
+      "url": "https://velora-studio.pl/cennik/#mezczyzni"
+    },
+    {
+      "name": "Mężczyźni — Okolica między brwiami",
+      "description": "Cena za jeden zabieg: 250 zł.",
+      "price": 250,
+      "currency": "PLN",
+      "url": "https://velora-studio.pl/cennik/#mezczyzni"
+    },
+    {
+      "name": "Mężczyźni — Uszy",
+      "description": "Cena za jeden zabieg: 250 zł.",
+      "price": 250,
+      "currency": "PLN",
+      "url": "https://velora-studio.pl/cennik/#mezczyzni"
+    },
+    {
+      "name": "Mężczyźni — Kontur brody",
+      "description": "Cena za jeden zabieg: 350 zł.",
+      "price": 350,
+      "currency": "PLN",
+      "url": "https://velora-studio.pl/cennik/#mezczyzni"
+    },
+    {
+      "name": "Mężczyźni — Cała twarz",
+      "description": "Cena za jeden zabieg: 550 zł.",
+      "price": 550,
+      "currency": "PLN",
+      "url": "https://velora-studio.pl/cennik/#mezczyzni"
+    },
+    {
+      "name": "Mężczyźni — Szyja",
+      "description": "Cena za jeden zabieg: 400 zł.",
+      "price": 400,
+      "currency": "PLN",
+      "url": "https://velora-studio.pl/cennik/#mezczyzni"
+    },
+    {
+      "name": "Mężczyźni — Kark",
+      "description": "Cena za jeden zabieg: 350 zł.",
+      "price": 350,
+      "currency": "PLN",
+      "url": "https://velora-studio.pl/cennik/#mezczyzni"
+    },
+    {
+      "name": "Mężczyźni — Pachy",
+      "description": "Cena za jeden zabieg: 350 zł.",
+      "price": 350,
+      "currency": "PLN",
+      "url": "https://velora-studio.pl/cennik/#mezczyzni"
+    },
+    {
+      "name": "Mężczyźni — Dłonie i palce",
+      "description": "Cena za jeden zabieg: 250 zł.",
+      "price": 250,
+      "currency": "PLN",
+      "url": "https://velora-studio.pl/cennik/#mezczyzni"
+    },
+    {
+      "name": "Mężczyźni — Przedramiona",
+      "description": "Cena za jeden zabieg: 450 zł.",
+      "price": 450,
+      "currency": "PLN",
+      "url": "https://velora-studio.pl/cennik/#mezczyzni"
+    },
+    {
+      "name": "Mężczyźni — Ramiona",
+      "description": "Cena za jeden zabieg: 450 zł.",
+      "price": 450,
+      "currency": "PLN",
+      "url": "https://velora-studio.pl/cennik/#mezczyzni"
+    },
+    {
+      "name": "Mężczyźni — Całe ręce",
+      "description": "Cena za jeden zabieg: 750 zł.",
+      "price": 750,
+      "currency": "PLN",
+      "url": "https://velora-studio.pl/cennik/#mezczyzni"
+    },
+    {
+      "name": "Mężczyźni — Bikini klasyczne",
+      "description": "Cena za jeden zabieg: 450 zł.",
+      "price": 450,
+      "currency": "PLN",
+      "url": "https://velora-studio.pl/cennik/#mezczyzni"
+    },
+    {
+      "name": "Mężczyźni — Bikini głębokie",
+      "description": "Cena za jeden zabieg: 550 zł.",
+      "price": 550,
+      "currency": "PLN",
+      "url": "https://velora-studio.pl/cennik/#mezczyzni"
+    },
+    {
+      "name": "Mężczyźni — Szpara pośladkowa",
+      "description": "Cena za jeden zabieg: 350 zł.",
+      "price": 350,
+      "currency": "PLN",
+      "url": "https://velora-studio.pl/cennik/#mezczyzni"
+    },
+    {
+      "name": "Mężczyźni — Stopy i palce",
+      "description": "Cena za jeden zabieg: 250 zł.",
+      "price": 250,
+      "currency": "PLN",
+      "url": "https://velora-studio.pl/cennik/#mezczyzni"
+    },
+    {
+      "name": "Mężczyźni — Kolana",
+      "description": "Cena za jeden zabieg: 250 zł.",
+      "price": 250,
+      "currency": "PLN",
+      "url": "https://velora-studio.pl/cennik/#mezczyzni"
+    },
+    {
+      "name": "Mężczyźni — Łydki",
+      "description": "Cena za jeden zabieg: 550 zł.",
+      "price": 550,
+      "currency": "PLN",
+      "url": "https://velora-studio.pl/cennik/#mezczyzni"
+    },
+    {
+      "name": "Mężczyźni — Uda",
+      "description": "Cena za jeden zabieg: 750 zł.",
+      "price": 750,
+      "currency": "PLN",
+      "url": "https://velora-studio.pl/cennik/#mezczyzni"
+    },
+    {
+      "name": "Mężczyźni — Całe nogi",
+      "description": "Cena za jeden zabieg: 1150 zł.",
+      "price": 1150,
+      "currency": "PLN",
+      "url": "https://velora-studio.pl/cennik/#mezczyzni"
+    },
+    {
+      "name": "Kobiety — Essential",
+      "description": "Pachy + bikini głębokie",
+      "price": 750,
+      "currency": "PLN",
+      "url": "https://velora-studio.pl/cennik/#pakiety"
+    },
+    {
+      "name": "Kobiety — Comfort",
+      "description": "Pachy + bikini głębokie + łydki",
+      "price": 1150,
+      "currency": "PLN",
+      "url": "https://velora-studio.pl/cennik/#pakiety"
+    },
+    {
+      "name": "Kobiety — Premium",
+      "description": "Pachy + bikini głębokie + całe nogi",
+      "price": 1590,
+      "currency": "PLN",
+      "url": "https://velora-studio.pl/cennik/#pakiety"
+    },
+    {
+      "name": "Kobiety — Signature",
+      "description": "Pachy + bikini głębokie + całe nogi + całe ręce",
+      "price": 2190,
+      "currency": "PLN",
+      "url": "https://velora-studio.pl/cennik/#pakiety"
+    },
+    {
+      "name": "Kobiety — Total Body",
+      "description": "Całe ciało",
+      "price": 2490,
+      "currency": "PLN",
+      "url": "https://velora-studio.pl/cennik/#pakiety"
+    },
+    {
+      "name": "Mężczyźni — Men Face",
+      "description": "Cała twarz + szyja",
+      "price": 850,
+      "currency": "PLN",
+      "url": "https://velora-studio.pl/cennik/#pakiety"
+    },
+    {
+      "name": "Mężczyźni — Men Sport",
+      "description": "Klatka piersiowa + brzuch + pachy",
+      "price": 1290,
+      "currency": "PLN",
+      "url": "https://velora-studio.pl/cennik/#pakiety"
+    },
+    {
+      "name": "Mężczyźni — Men Back",
+      "description": "Całe plecy + barki + kark",
+      "price": 1790,
+      "currency": "PLN",
+      "url": "https://velora-studio.pl/cennik/#pakiety"
+    },
+    {
+      "name": "Mężczyźni — Men Intimate",
+      "description": "Bikini głębokie + pośladki",
+      "price": 990,
+      "currency": "PLN",
+      "url": "https://velora-studio.pl/cennik/#pakiety"
+    },
+    {
+      "name": "Mężczyźni — Men Signature",
+      "description": "Całe plecy + klatka piersiowa + brzuch + pachy",
+      "price": 2290,
+      "currency": "PLN",
+      "url": "https://velora-studio.pl/cennik/#pakiety"
+    },
+    {
+      "name": "Mężczyźni — Men Total Body",
+      "description": "Całe ciało",
+      "price": 2990,
+      "currency": "PLN",
+      "url": "https://velora-studio.pl/cennik/#pakiety"
+    }
+  ],
+  "contacts": {
+    "telephone": "+48 501 833 129",
+    "address": "Jurija Gagarina 66, 54-620 Wrocław, Polska",
+    "url": "https://velora-studio.pl/kontakt/"
+  },
+  "resources": {
+    "sitemap": "https://velora-studio.pl/sitemap.xml",
+    "llms": "https://velora-studio.pl/llms.txt",
+    "llmsFull": "https://velora-studio.pl/llms-full.txt"
+  }
+}
