@@ -46,8 +46,6 @@ Precyzyjnie dobrane strefy i pakiety zabiegów.
 
 - Wnętrze ↗
 
-Wizualizacje aranżacji studia.
-
 ## Poznaj nasz zespół
 
 ### Swietłana Matwiejewa
