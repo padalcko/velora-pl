@@ -10,7 +10,7 @@
     "bookingNotice": "Wizyty po wcześniejszym umówieniu."
   },
   "language": "pl",
-  "lastUpdated": "2026-11-30",
+  "lastUpdated": "2026-12-01",
   "pages": [
     {
       "id": "https://velora-studio.pl/#webpage",
@@ -53,17 +53,28 @@
     {
       "id": "https://velora-studio.pl/technologia/#webpage",
       "type": "technologia",
-      "title": "Technologia LUMOS",
-      "description": "Poznaj technologię depilacji laserowej LUMOS.",
+      "title": "Nasz laser. Twój komfort.",
+      "description": "Poznaj laser diodowy LUMOS w VELORA Studio we Wrocławiu. Olga i Swietłana opowiadają o technologii, chłodzeniu, komforcie i efektach zabiegów.",
       "canonicalUrl": "https://velora-studio.pl/technologia/",
       "markdownUrl": "https://velora-studio.pl/technologia/index.md",
       "language": "pl",
       "topics": [
-        "Technologia dopasowana do potrzeb"
+        "Poznaj nasze urządzenie",
+        "W skrócie",
+        "Jak działa laser diodowy?",
+        "Dlaczego pracujemy właśnie na tym urządzeniu?",
+        "Tematy rozmowy",
+        "Technologia i wybór urządzenia",
+        "Organizacja pracy VELORA",
+        "Komfort i efekty zabiegów"
       ],
       "relatedPages": [
+        "https://velora-studio.pl/blog/ile-zabiegow/",
+        "https://velora-studio.pl/blog/jak-dziala/",
+        "https://velora-studio.pl/blog/jak-przygotowac-sie/",
         "https://velora-studio.pl/kontakt/"
-      ]
+      ],
+      "dateModified": "2026-12-01"
     },
     {
       "id": "https://velora-studio.pl/kontakt/#webpage",

@@ -16,14 +16,15 @@
 
 ## Technologia
 
-- [Technologia LUMOS](https://velora-studio.pl/technologia/)
+- [Nasz laser – technologia LUMOS i rozmowa ze specjalistkami VELORA](https://velora-studio.pl/technologia/)
 - [Technologia w Markdown](https://velora-studio.pl/technologia/index.md)
+> Informacje o laserze diodowym LUMOS, czterech długościach fal, chłodzeniu ICE Flow, optyce FAC, dermatoskopie oraz doświadczeniu specjalistek VELORA Studio.
 
 ## Główne strony
 
 - [Gładka skóra na dłużej.](https://velora-studio.pl/) — [Markdown](https://velora-studio.pl/index.md)
 - [Cennik depilacji laserowej](https://velora-studio.pl/cennik/) — [Markdown](https://velora-studio.pl/cennik/index.md)
-- [Technologia LUMOS](https://velora-studio.pl/technologia/) — [Markdown](https://velora-studio.pl/technologia/index.md)
+- [Nasz laser. Twój komfort.](https://velora-studio.pl/technologia/) — [Markdown](https://velora-studio.pl/technologia/index.md)
 - [Kontakt i rezerwacja wizyty](https://velora-studio.pl/kontakt/) — [Markdown](https://velora-studio.pl/kontakt/index.md)
 - [Blog VELORA](https://velora-studio.pl/blog/) — [Markdown](https://velora-studio.pl/blog/index.md)
 

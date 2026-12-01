@@ -948,6 +948,202 @@ textarea:focus-visible {
 .blog-grid .text-link {
   margin: 0;
 }
+.velora-interview {
+  overflow: clip;
+}
+.velora-interview > section {
+  max-width: 1320px;
+  margin-inline: auto;
+}
+.velora-interview__hero {
+  display: grid;
+  align-items: center;
+  gap: 28px;
+  padding-block: 34px 52px;
+}
+.velora-interview__hero-copy {
+  max-width: 650px;
+}
+.velora-interview__hero h1 {
+  margin-top: 10px;
+}
+.velora-interview__hero .lead {
+  font-size: clamp(19px, 2.2vw, 24px);
+}
+.velora-interview__hero-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 480px;
+  object-fit: cover;
+  border-radius: 16px;
+}
+.velora-interview__quick,
+.velora-interview__summary,
+.velora-interview__principle,
+.velora-interview__team,
+.velora-interview__navigation,
+.velora-interview__section,
+.velora-interview__related {
+  padding-block: 30px;
+}
+.velora-interview__features {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 22px;
+}
+.velora-interview__features article {
+  min-width: 0;
+  padding: 18px;
+  border: 1px solid #e1d7c7;
+  border-radius: 14px;
+  background: #fffaf4;
+}
+.velora-interview__features h3,
+.velora-interview__features p {
+  margin: 0;
+}
+.velora-interview__features p {
+  margin-top: 8px;
+}
+.velora-interview__device-details {
+  margin-top: 18px;
+}
+.velora-interview__prose {
+  max-width: 820px;
+}
+.velora-interview__prose p,
+.velora-interview__answer p,
+.velora-interview__joint p {
+  line-height: 1.75;
+}
+.velora-interview__specialists {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  max-width: 760px;
+  margin-top: 24px;
+}
+.velora-interview__specialist {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  min-width: 0;
+  padding: 16px;
+  border: 1px solid #e1d7c7;
+  border-radius: 14px;
+  background: #fffaf4;
+}
+.velora-interview__specialist img {
+  width: 76px;
+  height: 76px;
+  flex: none;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center top;
+  background: #e7dfd1;
+}
+.velora-interview__specialist h3,
+.velora-interview__specialist p {
+  margin: 0;
+}
+.velora-interview__specialist p {
+  margin-top: 5px;
+  font-size: 14px;
+}
+.velora-interview__navigation nav {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px 18px;
+  max-width: 900px;
+  margin-top: 16px;
+}
+.velora-interview__navigation a {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 0;
+  border-bottom: 1px solid #e1d7c7;
+  text-decoration: none;
+}
+.velora-interview__navigation a span {
+  color: #806331;
+  white-space: nowrap;
+}
+.velora-interview__question {
+  max-width: 860px;
+  padding: 24px 0;
+  border-bottom: 1px solid #e1d7c7;
+  scroll-margin-top: 24px;
+}
+.velora-interview__question h3 {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  margin: 0 0 16px;
+}
+.velora-interview__question h3 > span {
+  color: #98743e;
+  font: 20px Georgia, serif;
+}
+.velora-interview__answer + .velora-interview__answer,
+.velora-interview__joint {
+  margin-top: 20px;
+}
+.velora-interview__speaker {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+  color: #806331;
+  font-weight: 600;
+}
+.velora-interview__avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center top;
+  background: #e7dfd1;
+}
+.velora-interview__answer p,
+.velora-interview__joint p {
+  margin-block: 0 12px;
+}
+.velora-interview__question[id],
+.velora-interview__section[id] {
+  scroll-margin-top: 24px;
+}
+.velora-interview__related .blog-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.velora-interview__updated {
+  display: block;
+  max-width: 860px;
+  margin: 0 auto 24px;
+  color: #806331;
+  font-size: 13px;
+}
+@media (min-width: 651px) {
+  .velora-interview__features {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+@media (min-width: 901px) {
+  .velora-interview__hero {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 0.95fr);
+    gap: clamp(32px, 5vw, 72px);
+    padding-block: 44px 62px;
+  }
+}
+@media (max-width: 650px) {
+  .velora-interview__specialists,
+  .velora-interview__navigation nav,
+  .velora-interview__related .blog-grid {
+    grid-template-columns: 1fr;
+  }
+}
 .article-page {
   max-width: 850px;
   margin: auto;

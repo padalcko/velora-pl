@@ -178,7 +178,7 @@ def breadcrumbs(page):
     trail = [("Strona główna", "/")]
     if page["kind"] == "article":
         trail.append(("Blog", "/blog/"))
-    trail.append((page["heading"], page["route"]))
+    trail.append(("Nasz laser" if page["kind"] == "technologia" else page["heading"], page["route"]))
     return trail
 
 
@@ -247,6 +247,14 @@ def schema(page, services):
     webpage = {"@type": page_type, "@id": page["url"] + "#webpage", "url": page["url"],
                "name": page["title"], "description": page["description"], "inLanguage": "pl",
                "isPartOf": {"@id": WEBSITE}, "about": {"@id": STUDIO}}
+    if page["kind"] == "technologia":
+        webpage["inLanguage"] = "pl-PL"
+        webpage["about"] = [{"@id": STUDIO},
+                            {"@type": "Thing", "@id": page["url"] + "#lumos",
+                             "name": "Laser diodowy LUMOS"}]
+        webpage["primaryImageOfPage"] = absolute("/assets/hero.webp")
+        if page["dateModified"]:
+            webpage["dateModified"] = page["dateModified"]
     if breadcrumbs(page):
         webpage["breadcrumb"] = {"@id": page["url"] + "#breadcrumb"}
     if page["kind"] == "article":
@@ -255,8 +263,6 @@ def schema(page, services):
         webpage["mainEntity"] = {"@id": page["url"] + "#service"}
     if page["kind"] == "blog":
         webpage["mainEntity"] = {"@id": page["url"] + "#blog"}
-    if page["kind"] == "technologia":
-        webpage["mainEntity"] = {"@id": page["url"] + "#service"}
     if page["kind"] == "kontakt":
         webpage["mainEntity"] = {"@id": STUDIO}
     graph.append(webpage)
@@ -276,9 +282,12 @@ def schema(page, services):
                                                                "itemOffered": {"@type": "Service", "name": item["name"]}}
                                                               for item in services]}})
     if page["kind"] == "technologia":
-        graph.append({"@type": "Service", "@id": page["url"] + "#service",
-                      "name": "Depilacja laserowa z technologią LUMOS", "provider": {"@id": STUDIO},
-                      "areaServed": {"@type": "City", "name": "Wrocław"}})
+        for slug, name, image in (("olga-lyskowa", "Olga Łyskowa", "olga.webp"),
+                                  ("swietlana-matwiejewa", "Swietłana Matwiejewa", "swietlana.webp")):
+            graph.append({"@type": "Person", "@id": absolute("/#" + slug), "name": name,
+                          "image": absolute("/assets/" + image),
+                          "jobTitle": "Specjalistka depilacji laserowej",
+                          "worksFor": {"@id": STUDIO}})
     if page["kind"] == "blog":
         graph.append({"@type": "Blog", "@id": page["url"] + "#blog", "name": "Blog VELORA",
                       "url": page["url"], "publisher": {"@id": STUDIO}, "inLanguage": "pl"})
@@ -312,17 +321,27 @@ def schema(page, services):
 
 def seo_block(page, services):
     title, description = escape(page["title"], quote=True), escape(page["description"], quote=True)
+    og_title = escape("Nasz laser diodowy LUMOS | VELORA Studio", quote=True) \
+        if page["kind"] == "technologia" else title
+    og_description = escape(
+        "Poznaj technologię, doświadczenie i podejście specjalistek VELORA Studio do depilacji laserowej.",
+        quote=True) if page["kind"] == "technologia" else description
+    twitter_card = "summary_large_image" if page["kind"] == "technologia" else "summary"
     og_type = "article" if page["kind"] == "article" else "website"
     rows = ["    " + START, f'    <link rel="canonical" href="{page["url"]}" />',
             '    <meta name="robots" content="index, follow" />',
             f'    <meta property="og:type" content="{og_type}" />',
             '    <meta property="og:locale" content="pl_PL" />',
-            f'    <meta property="og:title" content="{title}" />',
-            f'    <meta property="og:description" content="{description}" />',
+            f'    <meta property="og:title" content="{og_title}" />',
+            f'    <meta property="og:description" content="{og_description}" />',
             f'    <meta property="og:url" content="{page["url"]}" />',
-            '    <meta name="twitter:card" content="summary" />',
-            f'    <meta name="twitter:title" content="{title}" />',
-            f'    <meta name="twitter:description" content="{description}" />',
+            *([f'    <meta property="og:image" content="{absolute("/assets/hero.webp")}" />']
+              if page["kind"] == "technologia" else []),
+            f'    <meta name="twitter:card" content="{twitter_card}" />',
+            f'    <meta name="twitter:title" content="{og_title}" />',
+            f'    <meta name="twitter:description" content="{og_description}" />',
+            *([f'    <meta name="twitter:image" content="{absolute("/assets/hero.webp")}" />']
+              if page["kind"] == "technologia" else []),
             f'    <link rel="alternate" type="text/markdown" href="{page["md"]}" />',
             f'    <script type="application/ld+json">']
     rows += ["      " + line for line in json.dumps(schema(page, services), ensure_ascii=False, indent=2).splitlines()]
@@ -503,8 +522,9 @@ def llms(pages, services):
             f"- [Cennik w Markdown]({index['/cennik/']['md']})",
             f"- Opublikowane pozycje cennika: {len(services)}.",
             "", "## Technologia", "",
-            f"- [Technologia LUMOS]({index['/technologia/']['url']})",
-            f"- [Technologia w Markdown]({index['/technologia/']['md']})"]
+            f"- [Nasz laser – technologia LUMOS i rozmowa ze specjalistkami VELORA]({index['/technologia/']['url']})",
+            f"- [Technologia w Markdown]({index['/technologia/']['md']})",
+            "> Informacje o laserze diodowym LUMOS, czterech długościach fal, chłodzeniu ICE Flow, optyce FAC, dermatoskopie oraz doświadczeniu specjalistek VELORA Studio."]
     for heading, routes in sections:
         rows += ["", "## " + heading, ""]
         for path in routes:
@@ -626,7 +646,8 @@ def validate(pages, services):
         assert find_one(tree, "meta", property="og:url").attrs["content"] == page["url"], path
         assert find_one(tree, "meta", name="twitter:card"), path
         assert len(list(tree.all("nav"))) >= (2 if breadcrumbs(page) else 1), path
-        assert all(n.attrs.get("alt", "").strip() for n in tree.all("img")), path
+        assert all(n.attrs.get("alt", "").strip() or n.has("velora-interview__avatar")
+                   for n in tree.all("img")), path
         assert source.count(CONFIG["telephone"]) >= 2 and CONFIG["streetAddress"] in source, path
         assert 'href="https://raccoon-studio.com.ua/"' in source, path
         schemas = [json.loads(n.raw()) for n in tree.all("script") if n.attrs.get("type") == "application/ld+json"]

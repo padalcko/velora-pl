@@ -11,7 +11,7 @@ PAGES = sorted(ROOT.rglob("index.html"))
 NAV = (
     ("Strona główna", "index.html"),
     ("Cennik", "cennik/index.html"),
-    ("Technologia", "technologia/index.html"),
+    ("Nasz laser", "technologia/index.html"),
     ("Blog", "blog/index.html"),
     ("Kontakt", "kontakt/index.html"),
 )
