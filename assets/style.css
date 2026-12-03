@@ -1194,11 +1194,20 @@ textarea:focus-visible {
   background: #fffaf4;
 }
 .article-author img {
+  display: block;
   width: 96px;
-  height: 120px;
+  height: 96px;
+  aspect-ratio: 1 / 1;
   flex: none;
   object-fit: cover;
-  border-radius: 10px;
+  object-position: center top;
+  border-radius: 50%;
+}
+.article-author img.article-author__portrait--olga {
+  object-position: center 5px;
+}
+.article-author > div {
+  min-width: 0;
 }
 .article-author p {
   margin: 0;
@@ -1213,9 +1222,11 @@ textarea:focus-visible {
     gap: 14px;
     padding: 14px;
   }
+}
+@media (max-width: 600px) {
   .article-author img {
     width: 72px;
-    height: 90px;
+    height: 72px;
   }
 }
 .gallery + small,

@@ -10,7 +10,7 @@
     "bookingNotice": "Wizyty po wcześniejszym umówieniu."
   },
   "language": "pl",
-  "lastUpdated": "2026-12-01",
+  "lastUpdated": "2026-12-03",
   "pages": [
     {
       "id": "https://velora-studio.pl/#webpage",
@@ -100,6 +100,7 @@
       "markdownUrl": "https://velora-studio.pl/blog/index.md",
       "language": "pl",
       "topics": [
+        "Zabiegi przypominające po depilacji laserowej",
         "Dlaczego depilacja laserowa wymaga serii zabiegów?",
         "Dla kogo jest depilacja laserowa?",
         "Czym jest depilacja laserowa i jak działa?",
@@ -114,6 +115,7 @@
         "https://velora-studio.pl/blog/jak-przygotowac-sie/",
         "https://velora-studio.pl/blog/szybka-depilacja/",
         "https://velora-studio.pl/blog/usuwanie-tatuazu/",
+        "https://velora-studio.pl/blog/zabiegi-przypominajace-po-depilacji-laserowej/",
         "https://velora-studio.pl/kontakt/"
       ]
     }
@@ -166,17 +168,18 @@
         "https://velora-studio.pl/blog/dla-kogo/",
         "https://velora-studio.pl/blog/jak-dziala/",
         "https://velora-studio.pl/blog/jak-przygotowac-sie/",
+        "https://velora-studio.pl/blog/zabiegi-przypominajace-po-depilacji-laserowej/",
         "https://velora-studio.pl/cennik/",
         "https://velora-studio.pl/kontakt/",
         "https://velora-studio.pl/technologia/"
       ],
-      "datePublished": "2026-11-30",
-      "dateModified": "2026-11-30",
+      "datePublished": "2026-12-03",
+      "dateModified": "2026-12-03",
       "author": {
-        "name": "Swietłana Matwiejewa",
+        "name": "Olga Liskowa",
         "role": "Specjalistka depilacji laserowej",
-        "url": "https://velora-studio.pl/#swietlana-matwiejewa",
-        "image": "https://velora-studio.pl/assets/swietlana.webp"
+        "url": "https://velora-studio.pl/#olga-lyskowa",
+        "image": "https://velora-studio.pl/assets/olga.webp"
       },
       "category": "Depilacja laserowa",
       "keywords": [
@@ -285,6 +288,61 @@
         "https://velora-studio.pl/kontakt/"
       ],
       "datePublished": "2026-11-30"
+    },
+    {
+      "id": "https://velora-studio.pl/blog/zabiegi-przypominajace-po-depilacji-laserowej/#webpage",
+      "type": "article",
+      "title": "Zabiegi przypominające po depilacji laserowej. Kiedy są potrzebne i jak często je wykonywać?",
+      "description": "Jak często wykonywać zabiegi przypominające po depilacji laserowej? Dowiedz się, kiedy są potrzebne, dlaczego włosy odrastają i jak utrzymać efekty.",
+      "canonicalUrl": "https://velora-studio.pl/blog/zabiegi-przypominajace-po-depilacji-laserowej/",
+      "markdownUrl": "https://velora-studio.pl/blog/zabiegi-przypominajace-po-depilacji-laserowej/index.md",
+      "language": "pl",
+      "topics": [
+        "W skrócie",
+        "Czy depilacja laserowa usuwa włosy na zawsze?",
+        "Dlaczego włosy odrastają po zakończeniu depilacji laserowej?",
+        "Jak często należy wykonywać zabiegi przypominające?",
+        "Czy wszystkie okolice ciała wymagają takiej samej częstotliwości zabiegów?",
+        "Depilacja laserowa a PCOS",
+        "Czy jeden zabieg przypominający wystarczy?",
+        "Jak przygotować się do zabiegu przypominającego?"
+      ],
+      "relatedPages": [
+        "https://velora-studio.pl/",
+        "https://velora-studio.pl/blog/",
+        "https://velora-studio.pl/blog/ile-zabiegow/",
+        "https://velora-studio.pl/blog/jak-dziala/",
+        "https://velora-studio.pl/blog/jak-przygotowac-sie/",
+        "https://velora-studio.pl/cennik/",
+        "https://velora-studio.pl/kontakt/",
+        "https://velora-studio.pl/technologia/"
+      ],
+      "datePublished": "2026-12-03",
+      "dateModified": "2026-12-03",
+      "author": {
+        "name": "Olga Liskowa",
+        "role": "Specjalistka depilacji laserowej",
+        "url": "https://velora-studio.pl/#olga-lyskowa",
+        "image": "https://velora-studio.pl/assets/olga.webp"
+      },
+      "category": "Depilacja laserowa",
+      "keywords": [
+        "zabiegi przypominające po depilacji laserowej",
+        "zabiegi podtrzymujące depilację laserową",
+        "depilacja laserowa po zakończeniu serii",
+        "jak często powtarzać depilację laserową",
+        "czy włosy odrastają po depilacji laserowej",
+        "depilacja laserowa raz w roku",
+        "jak długo utrzymuje się efekt depilacji laserowej",
+        "depilacja laserowa a hormony",
+        "depilacja laserowa a PCOS"
+      ],
+      "sources": [
+        "https://www.aad.org/public/cosmetic/hair-removal/laser-hair-removal-faqs",
+        "https://www.mayoclinic.org/tests-procedures/laser-hair-removal/about/pac-20394555",
+        "https://pubmed.ncbi.nlm.nih.gov/35634805/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10505534/"
+      ]
     }
   ],
   "services": [

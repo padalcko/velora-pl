@@ -316,6 +316,14 @@ def schema(page, services):
             graph.append(person)
             article["author"] = {"@id": person["@id"]}
         graph.append(article)
+        faq = find_one(page["main"], "div", **{"data-faq-schema": ""})
+        if faq:
+            graph.append({"@type": "FAQPage", "@id": page["url"] + "#faq",
+                          "mainEntity": [
+                              {"@type": "Question", "name": find_one(item, "summary").text(),
+                               "acceptedAnswer": {"@type": "Answer", "text": find_one(item, "p").text()}}
+                              for item in faq.all("details")
+                          ]})
     return {"@context": "https://schema.org", "@graph": graph}
 
 
@@ -360,8 +368,11 @@ def strip_generated(source):
 
 def article_listing(articles, blog_page):
     # dateModified is set in source HTML only for a substantive editorial update.
-    ordered = sorted(articles, key=lambda p: (p["dateModified"] or p["datePublished"] or "",
-                                              bool(p["dateModified"])), reverse=True)
+    ordered = sorted(articles, key=lambda p: (
+        p["dateModified"] or p["datePublished"] or "",
+        p["route"] == "/blog/zabiegi-przypominajace-po-depilacji-laserowej/",
+        bool(p["dateModified"]),
+    ), reverse=True)
     rows = ['      <section class="blog-grid">']
     for article in ordered:
         slug = article["route"].strip("/").split("/")[-1]
