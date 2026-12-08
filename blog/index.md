@@ -6,6 +6,14 @@ Język: pl
 
 Wiedza o depilacji laserowej dla kobiet i mężczyzn.
 
+## Jedna minuta do personalizacji zabiegu. Jak wykorzystujemy sztuczną inteligencję w depilacji laserowej?
+
+Jak wygląda analiza skóry i owłosienia za pomocą sztucznej inteligencji? Swietłana Matwiejewa pokazuje praktyczny test lasera LUMOS, w którym analiza i wstępna konfiguracja urządzenia zajęły około jednej minuty.
+
+Swietłana Matwiejewa 08.12.2026
+
+[Czytaj więcej ↗](https://velora-studio.pl/blog/depilacja-laserowa-ai-lumos/)
+
 ## Zabiegi przypominające po depilacji laserowej
 
 Kiedy warto powtórzyć depilację laserową po zakończeniu serii? Wyjaśniamy, od czego zależy trwałość efektów i kiedy kolejny zabieg jest rzeczywiście potrzebny.

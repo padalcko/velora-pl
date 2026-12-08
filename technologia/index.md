@@ -123,6 +123,8 @@ Korzystamy z niego podczas konsultacji oraz wtedy, gdy chcemy dokładniej oceni�
 
 To dodatkowe narzędzie wspierające naszą pracę, a nie urządzenie zastępujące diagnostykę dermatologiczną.
 
+[Zobacz, jak wygląda analiza skóry i owłosienia przez AI w praktyce.](https://velora-studio.pl/blog/depilacja-laserowa-ai-lumos/)
+
 ## Organizacja pracy VELORA
 
 ### 06 Dlaczego VELORA Studio nie korzysta z Booksy?

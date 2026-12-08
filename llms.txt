@@ -30,6 +30,7 @@
 
 ## Artykuły
 
+- [Jedna minuta do personalizacji zabiegu. Jak wykorzystujemy sztuczną inteligencję w depilacji laserowej?](https://velora-studio.pl/blog/depilacja-laserowa-ai-lumos/) — Zobacz, jak w VELORA Studio we Wrocławiu wykorzystujemy dermatoskop i sztuczną inteligencję lasera LUMOS do indywidualnego doboru parametrów zabiegu. — [Markdown](https://velora-studio.pl/blog/depilacja-laserowa-ai-lumos/index.md)
 - [Dla kogo jest depilacja laserowa?](https://velora-studio.pl/blog/dla-kogo/) — [Markdown](https://velora-studio.pl/blog/dla-kogo/index.md)
 - [Dlaczego depilacja laserowa wymaga serii zabiegów? Ile wizyt potrzeba, aby uzyskać trwałe efekty?](https://velora-studio.pl/blog/ile-zabiegow/) — Ile zabiegów depilacji laserowej potrzeba i co ile tygodni je wykonywać? Specjalistka VELORA wyjaśnia cykl wzrostu włosa, efekty i znaczenie regularności. — [Markdown](https://velora-studio.pl/blog/ile-zabiegow/index.md)
 - [Czym jest depilacja laserowa i jak działa?](https://velora-studio.pl/blog/jak-dziala/) — [Markdown](https://velora-studio.pl/blog/jak-dziala/index.md)

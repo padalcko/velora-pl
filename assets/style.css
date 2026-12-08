@@ -1489,3 +1489,28 @@ textarea:focus-visible {
     font-weight: 600;
   }
 }
+
+.article-page--lumos .article-photo {
+  margin: 28px 0;
+}
+.article-page--lumos .article-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.article-page--lumos .article-photo figcaption {
+  margin-top: 10px;
+  font-size: 14px;
+  line-height: 1.6;
+  color: #555;
+}
+.article-page--lumos .lumos-test-table table {
+  min-width: 0;
+  width: 100%;
+  table-layout: fixed;
+}
+.article-page--lumos .lumos-test-table caption {
+  text-align: left;
+  margin-bottom: 10px;
+  font-weight: 600;
+}

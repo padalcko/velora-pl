@@ -10,7 +10,7 @@
     "bookingNotice": "Wizyty po wcześniejszym umówieniu."
   },
   "language": "pl",
-  "lastUpdated": "2026-12-03",
+  "lastUpdated": "2026-12-08",
   "pages": [
     {
       "id": "https://velora-studio.pl/#webpage",
@@ -69,6 +69,7 @@
         "Komfort i efekty zabiegów"
       ],
       "relatedPages": [
+        "https://velora-studio.pl/blog/depilacja-laserowa-ai-lumos/",
         "https://velora-studio.pl/blog/ile-zabiegow/",
         "https://velora-studio.pl/blog/jak-dziala/",
         "https://velora-studio.pl/blog/jak-przygotowac-sie/",
@@ -100,6 +101,7 @@
       "markdownUrl": "https://velora-studio.pl/blog/index.md",
       "language": "pl",
       "topics": [
+        "Jedna minuta do personalizacji zabiegu. Jak wykorzystujemy sztuczną inteligencję w depilacji laserowej?",
         "Zabiegi przypominające po depilacji laserowej",
         "Dlaczego depilacja laserowa wymaga serii zabiegów?",
         "Dla kogo jest depilacja laserowa?",
@@ -109,6 +111,7 @@
         "Bezpieczne usuwanie tatuażu laserem Nd:YAG"
       ],
       "relatedPages": [
+        "https://velora-studio.pl/blog/depilacja-laserowa-ai-lumos/",
         "https://velora-studio.pl/blog/dla-kogo/",
         "https://velora-studio.pl/blog/ile-zabiegow/",
         "https://velora-studio.pl/blog/jak-dziala/",
@@ -121,6 +124,53 @@
     }
   ],
   "articles": [
+    {
+      "id": "https://velora-studio.pl/blog/depilacja-laserowa-ai-lumos/#webpage",
+      "type": "article",
+      "title": "Jedna minuta do personalizacji zabiegu. Jak wykorzystujemy sztuczną inteligencję w depilacji laserowej?",
+      "description": "Praktyczny test w VELORA Studio we Wrocławiu: Swietłana Matwiejewa pokazuje analizę skóry i owłosienia ręki mężczyzny dermatoskopem i AI lasera LUMOS dostarczonego przez LTS Market. Analiza i wstępna konfiguracja zajęły około jednej minuty. Wyniki tego testu: typ skóry II według klasyfikacji urządzenia, średnie owłosienie, ciemny kolor typu III, plamka 10 × 30 mm, rekomendowana energia 27 J i częstotliwość 5 Hz. To dokumentacja jednego testu, nie uniwersalne zalecenia. Ostateczne parametry zatwierdza specjalista; AI nie zastępuje kwalifikacji ani diagnostyki medycznej. Zdjęcia mogą wspierać dokumentację w elektronicznej karcie klienta CRM.",
+      "canonicalUrl": "https://velora-studio.pl/blog/depilacja-laserowa-ai-lumos/",
+      "markdownUrl": "https://velora-studio.pl/blog/depilacja-laserowa-ai-lumos/index.md",
+      "language": "pl",
+      "topics": [
+        "W skrócie",
+        "Dlaczego indywidualny dobór parametrów depilacji laserowej jest tak ważny?",
+        "Jedna minuta – sprawdziliśmy to w praktyce",
+        "Jak wygląda analiza skóry za pomocą sztucznej inteligencji w laserze LUMOS?",
+        "Elektroniczna karta klienta – cyfrowa historia zabiegów i dokumentacja fotograficzna",
+        "Co sztuczna inteligencja zmienia w codziennej pracy specjalisty?",
+        "Technologia wspiera doświadczenie specjalisty",
+        "Branża beauty również musi iść z duchem czasu"
+      ],
+      "relatedPages": [
+        "https://velora-studio.pl/",
+        "https://velora-studio.pl/blog/",
+        "https://velora-studio.pl/blog/ile-zabiegow/",
+        "https://velora-studio.pl/blog/jak-przygotowac-sie/",
+        "https://velora-studio.pl/blog/zabiegi-przypominajace-po-depilacji-laserowej/",
+        "https://velora-studio.pl/cennik/",
+        "https://velora-studio.pl/kontakt/",
+        "https://velora-studio.pl/technologia/"
+      ],
+      "datePublished": "2026-12-08",
+      "dateModified": "2026-12-08",
+      "author": {
+        "name": "Swietłana Matwiejewa",
+        "role": "Specjalistka depilacji laserowej",
+        "url": "https://velora-studio.pl/#swietlana-matwiejewa",
+        "image": "https://velora-studio.pl/assets/swietlana.webp"
+      },
+      "category": "Technologie",
+      "keywords": [
+        "depilacja laserowa z AI",
+        "laser diodowy LUMOS",
+        "dermatoskop",
+        "analiza skóry i owłosienia",
+        "indywidualny dobór parametrów",
+        "elektroniczna karta klienta",
+        "depilacja laserowa mężczyzn Wrocław"
+      ]
+    },
     {
       "id": "https://velora-studio.pl/blog/dla-kogo/#webpage",
       "type": "article",

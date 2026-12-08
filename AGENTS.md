@@ -1,6 +1,7 @@
 # VELORA project rules
 
 - The public site is Polish only (`lang="pl"`). Do not add language variants or unnecessary hreflang.
+- Blog listing cards must NEVER contain images, covers, thumbnails, or other photographs. This applies to every blog card, including newly added articles. Article body images and social metadata images are separate from listing cards.
 - Keep the VELORA palette, typography, shared header/footer, and mobile-first layout. Do not duplicate header navigation in the footer.
 - Use the shared logo asset in header and footer. Protect VELORA and Raccoon SEO Studio with `translate="no"` and `notranslate`.
 - Keep the Raccoon SEO Studio credit and its working external link on every page.

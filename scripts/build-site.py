@@ -166,6 +166,10 @@ def page_record(path, source):
                 title=title, heading=headings[0].text(), description=description,
                 datePublished=date, dateModified=modified.attrs.get("datetime") if modified else None,
                 author=author, category=article_section.attrs.get("data-category") if article_section else None,
+                cover=canonical_link(article_section.attrs["data-cover"], absolute(path_route))
+                if article_section and article_section.attrs.get("data-cover") else None,
+                coverAlt=article_section.attrs.get("data-cover-alt") if article_section else None,
+                aiDescription=article_section.attrs.get("data-ai-description") if article_section else None,
                 cardTitle=article_section.attrs.get("data-card-title") if article_section else None,
                 cardDescription=article_section.attrs.get("data-card-description") if article_section else None,
                 keywords=[v.strip() for v in article_section.attrs.get("data-keywords", "").split(",") if v.strip()]
@@ -234,13 +238,14 @@ def prices(price_page):
 
 def schema(page, services):
     graph = []
-    if page["kind"] == "home":
+    if page["kind"] == "home" or page["cover"]:
         graph.append({"@type": "BeautySalon", "@id": STUDIO, "name": CONFIG["name"],
                       "url": absolute("/"), "telephone": CONFIG["telephone"],
                       "address": {"@type": "PostalAddress", "streetAddress": CONFIG["streetAddress"],
                                   "postalCode": CONFIG["postalCode"], "addressLocality": CONFIG["addressLocality"],
                                   "addressCountry": CONFIG["addressCountry"]},
                       "logo": absolute("/assets/logo.svg")})
+    if page["kind"] == "home":
         graph.append({"@type": "WebSite", "@id": WEBSITE, "url": absolute("/"),
                       "name": CONFIG["name"], "inLanguage": "pl", "publisher": {"@id": STUDIO}})
     page_type = "ContactPage" if page["kind"] == "kontakt" else "CollectionPage" if page["kind"] == "blog" else "WebPage"
@@ -315,6 +320,19 @@ def schema(page, services):
                 person["image"] = page["author"]["image"]
             graph.append(person)
             article["author"] = {"@id": person["@id"]}
+        if page["cover"]:
+            image_id = page["url"] + "#image"
+            graph.append({"@type": "ImageObject", "@id": image_id,
+                          "contentUrl": page["cover"], "url": page["cover"],
+                          "width": 1672, "height": 941, "caption": page["coverAlt"]})
+            article["image"] = {"@id": image_id}
+            article["about"] = [{"@id": STUDIO}] + [
+                {"@type": "Thing", "name": name} for name in
+                ("depilacja laserowa", "sztuczna inteligencja", "dermatoskopia", "analiza skóry i owłosienia")]
+            article["mentions"] = [
+                {"@type": "Thing", "@id": absolute("/technologia/#lumos"), "name": "Laser diodowy LUMOS"},
+                {"@type": "Organization", "name": "LTS Market", "url": "https://ltsmarket.pl/nowe/lumos/"},
+                {"@type": "Place", "name": CONFIG["addressLocality"]}]
         graph.append(article)
         faq = find_one(page["main"], "div", **{"data-faq-schema": ""})
         if faq:
@@ -334,7 +352,8 @@ def seo_block(page, services):
     og_description = escape(
         "Poznaj technologię, doświadczenie i podejście specjalistek VELORA Studio do depilacji laserowej.",
         quote=True) if page["kind"] == "technologia" else description
-    twitter_card = "summary_large_image" if page["kind"] == "technologia" else "summary"
+    social_image = page["cover"] or (absolute("/assets/hero.webp") if page["kind"] == "technologia" else None)
+    twitter_card = "summary_large_image" if social_image else "summary"
     og_type = "article" if page["kind"] == "article" else "website"
     rows = ["    " + START, f'    <link rel="canonical" href="{page["url"]}" />',
             '    <meta name="robots" content="index, follow" />',
@@ -343,13 +362,13 @@ def seo_block(page, services):
             f'    <meta property="og:title" content="{og_title}" />',
             f'    <meta property="og:description" content="{og_description}" />',
             f'    <meta property="og:url" content="{page["url"]}" />',
-            *([f'    <meta property="og:image" content="{absolute("/assets/hero.webp")}" />']
-              if page["kind"] == "technologia" else []),
+            *([f'    <meta property="og:image" content="{social_image}" />']
+              if social_image else []),
             f'    <meta name="twitter:card" content="{twitter_card}" />',
             f'    <meta name="twitter:title" content="{og_title}" />',
             f'    <meta name="twitter:description" content="{og_description}" />',
-            *([f'    <meta name="twitter:image" content="{absolute("/assets/hero.webp")}" />']
-              if page["kind"] == "technologia" else []),
+            *([f'    <meta name="twitter:image" content="{social_image}" />']
+              if social_image else []),
             f'    <link rel="alternate" type="text/markdown" href="{page["md"]}" />',
             f'    <script type="application/ld+json">']
     rows += ["      " + line for line in json.dumps(schema(page, services), ensure_ascii=False, indent=2).splitlines()]
@@ -382,7 +401,8 @@ def article_listing(articles, blog_page):
         category = (article["category"] or "Poradnik").upper()
         card_title = article["cardTitle"] or article["heading"]
         card_description = article["cardDescription"] or article["description"]
-        rows += ["        <article>", f'          <span class="eyebrow">{escape(category)}</span>',
+        rows.append("        <article>")
+        rows += [f'          <span class="eyebrow">{escape(category)}</span>',
                  f'          <h2><a href="{href}">{escape(card_title)}</a></h2>',
                  f'          <p>{escape(card_description)}</p>',
                  '          <div class="blog-card__footer">',
@@ -432,6 +452,13 @@ def markdown_content(page):
             return
         if node.tag in ("h2", "h3", "h4"):
             lines.append("#" * int(node.tag[1]) + " " + node.text())
+            return
+        if node.tag == "figure" and node.has("article-photo"):
+            photo, caption = find_one(node, "img"), find_one(node, "figcaption")
+            if photo:
+                lines.append(f'![{photo.attrs.get("alt", "")}]({canonical_link(photo.attrs["src"], page["url"])})')
+            if caption:
+                lines.append(caption.text())
             return
         if node.tag in ("p", "summary"):
             value = re.sub(r"\s+", " ", inline(node, page["url"])).strip()
@@ -503,6 +530,8 @@ def markdown(page):
         metadata += [f"Autor: {page['author']['name']}", f"Rola: {page['author']['role']}"]
     if page["category"]:
         metadata.append(f"Kategoria: {page['category']}")
+    if page["cover"]:
+        metadata.append("Wydawca: VELORA Studio")
     body = markdown_content(page)
     return "\n".join(metadata) + "\n\n" + body
 
@@ -561,7 +590,7 @@ def catalog(pages, services):
                 links.add(href.split("#", 1)[0])
         links.discard(page["url"])
         item = {"id": page["url"] + "#webpage", "type": page["kind"], "title": page["heading"],
-                "description": page["description"], "canonicalUrl": page["url"],
+                "description": page["aiDescription"] or page["description"], "canonicalUrl": page["url"],
                 "markdownUrl": page["md"], "language": "pl",
                 "topics": [h.text() for h in page["main"].all("h2") if not h.parent.has("cta")][:8],
                 "relatedPages": sorted(links)}
@@ -677,7 +706,7 @@ def validate(pages, services):
             assert posting["author"]["@id"] == person["@id"] == page["author"]["url"]
             assert posting["datePublished"] == page["datePublished"]
             assert posting["dateModified"] == page["dateModified"]
-            assert posting["citation"] == page["citations"]
+            assert posting.get("citation", []) == page["citations"]
             assert page["author"]["name"] in md and "Data aktualizacji:" in md
             for link in page["main"].all("a"):
                 href = link.attrs.get("href", "")
