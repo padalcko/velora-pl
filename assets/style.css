@@ -1146,7 +1146,37 @@ textarea:focus-visible {
 }
 .article-page {
   max-width: 850px;
+  min-width: 0;
   margin: auto;
+}
+.article-page figure {
+  box-sizing: border-box;
+  max-width: 100%;
+  min-width: 0;
+  margin: 28px 0;
+}
+.article-page picture {
+  display: block;
+  max-width: 100%;
+  min-width: 0;
+}
+.article-page figure img,
+.article-page p > img,
+.article-page li > img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+.article-page figure > img,
+.article-page figure picture img {
+  width: 100%;
+}
+.article-page figcaption {
+  max-width: 100%;
+  margin-top: 10px;
+  font-size: 14px;
+  line-height: 1.6;
+  color: #555;
 }
 .article-page h1 {
   font-size: clamp(34px, 5vw, 58px);
@@ -1167,6 +1197,24 @@ textarea:focus-visible {
 }
 .article-page .article-byline {
   font-weight: 600;
+}
+.article-toc {
+  margin: 28px 0;
+  padding: 18px 22px;
+  border: 1px solid #e3d8c6;
+  border-radius: 12px;
+  background: #fffaf4;
+}
+.article-toc h2 {
+  margin: 0 0 10px;
+  font-size: 20px;
+}
+.article-toc ol {
+  margin: 0;
+  padding-left: 22px;
+}
+.article-toc li + li {
+  margin-top: 6px;
 }
 .article-table {
   max-width: 100%;
@@ -1205,6 +1253,12 @@ textarea:focus-visible {
 }
 .article-author img.article-author__portrait--olga {
   object-position: center 5px;
+}
+.article-author img.article-author__logo {
+  padding: 10px;
+  border: 1px solid #e3d8c6;
+  background: #fff;
+  object-fit: contain;
 }
 .article-author > div {
   min-width: 0;
@@ -1490,20 +1544,6 @@ textarea:focus-visible {
   }
 }
 
-.article-page--lumos .article-photo {
-  margin: 28px 0;
-}
-.article-page--lumos .article-photo img {
-  display: block;
-  width: 100%;
-  height: auto;
-}
-.article-page--lumos .article-photo figcaption {
-  margin-top: 10px;
-  font-size: 14px;
-  line-height: 1.6;
-  color: #555;
-}
 .article-page--lumos .lumos-test-table table {
   min-width: 0;
   width: 100%;

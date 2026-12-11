@@ -6,6 +6,22 @@ Język: pl
 
 Wiedza o depilacji laserowej dla kobiet i mężczyzn.
 
+## Dlaczego w VELORA Studio wybraliśmy laser LUMOS? Technologia, doświadczenie i zaufanie
+
+Poznaj powody wyboru lasera LUMOS przez VELORA Studio. Nowoczesna technologia, ponad trzy lata współpracy z Laser Tech Service oraz wsparcie LTS Market.
+
+VELORA Studio 11.12.2026
+
+[Czytaj więcej ↗](https://velora-studio.pl/blog/dlaczego-wybralismy-laser-lumos/)
+
+## Dlaczego depilacja laserowa nie działa? 7 najczęstszych przyczyn braku efektów
+
+Brak efektów depilacji laserowej? Poznaj 7 najczęstszych przyczyn, znaczenie parametrów lasera, hormonów i cyklu wzrostu włosów. VELORA Wrocław.
+
+Olga Liskowa 11.12.2026
+
+[Czytaj więcej ↗](https://velora-studio.pl/blog/dlaczego-depilacja-laserowa-nie-dziala/)
+
 ## Jedna minuta do personalizacji zabiegu. Jak wykorzystujemy sztuczną inteligencję w depilacji laserowej?
 
 Jak wygląda analiza skóry i owłosienia za pomocą sztucznej inteligencji? Swietłana Matwiejewa pokazuje praktyczny test lasera LUMOS, w którym analiza i wstępna konfiguracja urządzenia zajęły około jednej minuty.

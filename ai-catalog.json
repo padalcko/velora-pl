@@ -10,7 +10,7 @@
     "bookingNotice": "Wizyty po wcześniejszym umówieniu."
   },
   "language": "pl",
-  "lastUpdated": "2026-12-08",
+  "lastUpdated": "2026-12-11",
   "pages": [
     {
       "id": "https://velora-studio.pl/#webpage",
@@ -101,18 +101,20 @@
       "markdownUrl": "https://velora-studio.pl/blog/index.md",
       "language": "pl",
       "topics": [
+        "Dlaczego w VELORA Studio wybraliśmy laser LUMOS? Technologia, doświadczenie i zaufanie",
+        "Dlaczego depilacja laserowa nie działa? 7 najczęstszych przyczyn braku efektów",
         "Jedna minuta do personalizacji zabiegu. Jak wykorzystujemy sztuczną inteligencję w depilacji laserowej?",
         "Zabiegi przypominające po depilacji laserowej",
         "Dlaczego depilacja laserowa wymaga serii zabiegów?",
         "Dla kogo jest depilacja laserowa?",
         "Czym jest depilacja laserowa i jak działa?",
-        "Jak przygotować się do depilacji laserowej?",
-        "Szybka i komfortowa depilacja laserowa",
-        "Bezpieczne usuwanie tatuażu laserem Nd:YAG"
+        "Jak przygotować się do depilacji laserowej?"
       ],
       "relatedPages": [
         "https://velora-studio.pl/blog/depilacja-laserowa-ai-lumos/",
         "https://velora-studio.pl/blog/dla-kogo/",
+        "https://velora-studio.pl/blog/dlaczego-depilacja-laserowa-nie-dziala/",
+        "https://velora-studio.pl/blog/dlaczego-wybralismy-laser-lumos/",
         "https://velora-studio.pl/blog/ile-zabiegow/",
         "https://velora-studio.pl/blog/jak-dziala/",
         "https://velora-studio.pl/blog/jak-przygotowac-sie/",
@@ -157,6 +159,7 @@
       "author": {
         "name": "Swietłana Matwiejewa",
         "role": "Specjalistka depilacji laserowej",
+        "type": "Person",
         "url": "https://velora-studio.pl/#swietlana-matwiejewa",
         "image": "https://velora-studio.pl/assets/swietlana.webp"
       },
@@ -195,6 +198,118 @@
       "datePublished": "2026-11-30"
     },
     {
+      "id": "https://velora-studio.pl/blog/dlaczego-depilacja-laserowa-nie-dziala/#webpage",
+      "type": "article",
+      "title": "Dlaczego depilacja laserowa nie działa? 7 najczęstszych przyczyn braku efektów",
+      "description": "VELORA Studio we Wrocławiu specjalizuje się w depilacji laserowej i obecnie korzysta z lasera diodowego LUMOS. Studio modernizuje urządzenia co 2–3 lata i współpracuje z Laser Tech Service od ponad trzech lat; serwis obejmował wcześniejsze urządzenia diodowe, CO₂ i Nd:YAG. LUMOS zakupiono przez LTS Market ze wsparciem leasingowym i gwarancyjnym.",
+      "canonicalUrl": "https://velora-studio.pl/blog/dlaczego-depilacja-laserowa-nie-dziala/",
+      "markdownUrl": "https://velora-studio.pl/blog/dlaczego-depilacja-laserowa-nie-dziala/index.md",
+      "language": "pl",
+      "topics": [
+        "W skrócie",
+        "Spis treści",
+        "1. Włosy znajdują się w różnych fazach wzrostu",
+        "2. Parametry lasera zostały niewłaściwie dobrane",
+        "3. Wykonano zbyt mało zabiegów",
+        "4. Odstępy między zabiegami są niewłaściwe",
+        "5. Kolor włosów ogranicza skuteczność lasera",
+        "6. Na wzrost włosów wpływają hormony"
+      ],
+      "relatedPages": [
+        "https://velora-studio.pl/blog/",
+        "https://velora-studio.pl/blog/dlaczego-wybralismy-laser-lumos/",
+        "https://velora-studio.pl/blog/ile-zabiegow/",
+        "https://velora-studio.pl/blog/jak-przygotowac-sie/",
+        "https://velora-studio.pl/blog/zabiegi-przypominajace-po-depilacji-laserowej/",
+        "https://velora-studio.pl/cennik/",
+        "https://velora-studio.pl/kontakt/",
+        "https://velora-studio.pl/technologia/"
+      ],
+      "datePublished": "2026-12-11",
+      "dateModified": "2026-12-11",
+      "author": {
+        "name": "Olga Liskowa",
+        "role": "Specjalistka depilacji laserowej",
+        "type": "Person",
+        "url": "https://velora-studio.pl/#olga-lyskowa",
+        "image": "https://velora-studio.pl/assets/olga.webp"
+      },
+      "category": "Depilacja laserowa",
+      "keywords": [
+        "laser LUMOS",
+        "laser diodowy LUMOS",
+        "depilacja laserowa LUMOS Wrocław",
+        "serwis laserów kosmetycznych Wrocław",
+        "serwis laserów diodowych",
+        "serwis laserów CO2",
+        "serwis laserów Nd:YAG",
+        "Laser Tech Service",
+        "LTS Market",
+        "leasing urządzeń kosmetycznych",
+        "gwarancja na laser kosmetyczny",
+        "LUMOS ICE Flow FAC"
+      ]
+    },
+    {
+      "id": "https://velora-studio.pl/blog/dlaczego-wybralismy-laser-lumos/#webpage",
+      "type": "article",
+      "title": "Dlaczego w VELORA Studio wybraliśmy laser LUMOS? Technologia, doświadczenie i zaufanie",
+      "description": "VELORA Studio we Wrocławiu specjalizuje się w depilacji laserowej i obecnie korzysta z lasera diodowego LUMOS. Studio modernizuje urządzenia co 2–3 lata i współpracuje z Laser Tech Service od ponad trzech lat; serwis obejmował wcześniejsze urządzenia diodowe, CO₂ i Nd:YAG. LUMOS zakupiono przez LTS Market ze wsparciem leasingowym i gwarancyjnym.",
+      "canonicalUrl": "https://velora-studio.pl/blog/dlaczego-wybralismy-laser-lumos/",
+      "markdownUrl": "https://velora-studio.pl/blog/dlaczego-wybralismy-laser-lumos/index.md",
+      "language": "pl",
+      "topics": [
+        "W skrócie",
+        "Spis treści",
+        "Od doświadczenia z różnymi technologiami do świadomej specjalizacji",
+        "Dlaczego regularnie wymieniamy urządzenia?",
+        "Co było dla nas najważniejsze przy wyborze nowego lasera?",
+        "LUMOS – technologia, która przekonała nas do zakupu",
+        "Profesjonalny serwis jest dla nas równie ważny jak samo urządzenie",
+        "Ponad trzy lata współpracy z Laser Tech Service"
+      ],
+      "relatedPages": [
+        "https://velora-studio.pl/blog/",
+        "https://velora-studio.pl/blog/depilacja-laserowa-ai-lumos/",
+        "https://velora-studio.pl/blog/dlaczego-depilacja-laserowa-nie-dziala/",
+        "https://velora-studio.pl/blog/ile-zabiegow/",
+        "https://velora-studio.pl/cennik/",
+        "https://velora-studio.pl/kontakt/",
+        "https://velora-studio.pl/technologia/"
+      ],
+      "datePublished": "2026-12-11",
+      "dateModified": "2026-12-11",
+      "author": {
+        "name": "VELORA Studio",
+        "role": "Studio specjalizujące się w depilacji laserowej we Wrocławiu.",
+        "type": "Organization",
+        "url": "https://velora-studio.pl/#studio",
+        "image": "https://velora-studio.pl/assets/logo.svg"
+      },
+      "keyFacts": [
+        "VELORA Studio działa we Wrocławiu i specjalizuje się w depilacji laserowej.",
+        "Aktualnie studio korzysta z diodowego lasera LUMOS.",
+        "VELORA Studio przyjęło zasadę wymiany urządzeń co 2–3 lata.",
+        "Współpraca z Laser Tech Service trwa ponad trzy lata i obejmowała planowy oraz awaryjny serwis wcześniejszych laserów diodowych, CO₂ i Nd:YAG.",
+        "Laser LUMOS kupiono za pośrednictwem LTS Market, który zapewnił wsparcie w zakresie leasingu, gwarancji i obsługi gwarancyjnej."
+      ],
+      "category": "Technologia depilacji laserowej",
+      "keywords": [
+        "laser LUMOS",
+        "laser diodowy LUMOS",
+        "depilacja laserowa LUMOS Wrocław",
+        "serwis laserów kosmetycznych Wrocław",
+        "serwis laserów diodowych",
+        "serwis laserów CO2",
+        "serwis laserów Nd:YAG",
+        "Laser Tech Service",
+        "LTS Market",
+        "leasing urządzeń kosmetycznych",
+        "gwarancja na laser kosmetyczny",
+        "LUMOS ICE Flow FAC"
+      ]
+    },
+    {
       "id": "https://velora-studio.pl/blog/ile-zabiegow/#webpage",
       "type": "article",
       "title": "Dlaczego depilacja laserowa wymaga serii zabiegów? Ile wizyt potrzeba, aby uzyskać trwałe efekty?",
@@ -228,6 +343,7 @@
       "author": {
         "name": "Olga Liskowa",
         "role": "Specjalistka depilacji laserowej",
+        "type": "Person",
         "url": "https://velora-studio.pl/#olga-lyskowa",
         "image": "https://velora-studio.pl/assets/olga.webp"
       },
@@ -372,6 +488,7 @@
       "author": {
         "name": "Olga Liskowa",
         "role": "Specjalistka depilacji laserowej",
+        "type": "Person",
         "url": "https://velora-studio.pl/#olga-lyskowa",
         "image": "https://velora-studio.pl/assets/olga.webp"
       },

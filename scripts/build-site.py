@@ -150,6 +150,7 @@ def page_record(path, source):
     if author_section:
         author = {"name": author_section.attrs["data-author-name"],
                   "role": author_section.attrs["data-author-role"],
+                  "type": author_section.attrs.get("data-author-type", "Person"),
                   "url": canonical_link(author_section.attrs["data-author-url"], absolute(route(path)))}
         author_photo = find_one(author_section, "img")
         if author_photo:
@@ -313,13 +314,15 @@ def schema(page, services):
         if page["citations"]:
             article["citation"] = page["citations"]
         if page["author"]:
-            person = {"@type": "Person", "@id": page["author"]["url"],
-                      "name": page["author"]["name"], "jobTitle": page["author"]["role"],
-                      "url": page["author"]["url"], "worksFor": {"@id": STUDIO}}
+            author = {"@type": page["author"]["type"], "@id": page["author"]["url"],
+                      "name": page["author"]["name"], "url": page["author"]["url"]}
+            if page["author"]["type"] == "Person":
+                author["jobTitle"] = page["author"]["role"]
+                author["worksFor"] = {"@id": STUDIO}
             if page["author"].get("image"):
-                person["image"] = page["author"]["image"]
-            graph.append(person)
-            article["author"] = {"@id": person["@id"]}
+                author["image"] = page["author"]["image"]
+            graph.append(author)
+            article["author"] = {"@id": author["@id"]}
         if page["cover"]:
             image_id = page["url"] + "#image"
             graph.append({"@type": "ImageObject", "@id": image_id,
@@ -333,6 +336,14 @@ def schema(page, services):
                 {"@type": "Thing", "@id": absolute("/technologia/#lumos"), "name": "Laser diodowy LUMOS"},
                 {"@type": "Organization", "name": "LTS Market", "url": "https://ltsmarket.pl/nowe/lumos/"},
                 {"@type": "Place", "name": CONFIG["addressLocality"]}]
+        if page["route"] == "/blog/dlaczego-wybralismy-laser-lumos/":
+            article["about"] = [{"@type": "Product", "@id": "https://ltsmarket.pl/nowe/lumos/#product",
+                                "name": "Laser diodowy LUMOS"}]
+            article["mentions"] = [
+                {"@type": "Organization", "@id": "https://lasertechservice.pl/#organization",
+                 "name": "Laser Tech Service", "url": "https://lasertechservice.pl/"},
+                {"@type": "Organization", "@id": "https://ltsmarket.pl/#organization",
+                 "name": "LTS Market", "url": "https://ltsmarket.pl/"}]
         graph.append(article)
         faq = find_one(page["main"], "div", **{"data-faq-schema": ""})
         if faq:
@@ -389,6 +400,7 @@ def article_listing(articles, blog_page):
     # dateModified is set in source HTML only for a substantive editorial update.
     ordered = sorted(articles, key=lambda p: (
         p["dateModified"] or p["datePublished"] or "",
+        p["route"] == "/blog/dlaczego-wybralismy-laser-lumos/",
         p["route"] == "/blog/zabiegi-przypominajace-po-depilacji-laserowej/",
         bool(p["dateModified"]),
     ), reverse=True)
@@ -600,6 +612,14 @@ def catalog(pages, services):
             item["dateModified"] = page["dateModified"]
         if page["author"]:
             item["author"] = page["author"]
+        if page["route"] == "/blog/dlaczego-wybralismy-laser-lumos/":
+            item["keyFacts"] = [
+                "VELORA Studio działa we Wrocławiu i specjalizuje się w depilacji laserowej.",
+                "Aktualnie studio korzysta z diodowego lasera LUMOS.",
+                "VELORA Studio przyjęło zasadę wymiany urządzeń co 2–3 lata.",
+                "Współpraca z Laser Tech Service trwa ponad trzy lata i obejmowała planowy oraz awaryjny serwis wcześniejszych laserów diodowych, CO₂ i Nd:YAG.",
+                "Laser LUMOS kupiono za pośrednictwem LTS Market, który zapewnił wsparcie w zakresie leasingu, gwarancji i obsługi gwarancyjnej.",
+            ]
         if page["category"]:
             item["category"] = page["category"]
         if page["keywords"]:
@@ -702,8 +722,9 @@ def validate(pages, services):
         if page["author"]:
             graph = schemas[0]["@graph"]
             posting = next(n for n in graph if n.get("@type") == "BlogPosting")
-            person = next(n for n in graph if n.get("@type") == "Person")
-            assert posting["author"]["@id"] == person["@id"] == page["author"]["url"]
+            author = next(n for n in graph if n.get("@type") == page["author"]["type"]
+                          and n.get("@id") == page["author"]["url"])
+            assert posting["author"]["@id"] == author["@id"] == page["author"]["url"]
             assert posting["datePublished"] == page["datePublished"]
             assert posting["dateModified"] == page["dateModified"]
             assert posting.get("citation", []) == page["citations"]
