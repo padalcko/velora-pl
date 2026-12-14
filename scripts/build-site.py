@@ -344,6 +344,18 @@ def schema(page, services):
                  "name": "Laser Tech Service", "url": "https://lasertechservice.pl/"},
                 {"@type": "Organization", "@id": "https://ltsmarket.pl/#organization",
                  "name": "LTS Market", "url": "https://ltsmarket.pl/"}]
+        if page["route"] == "/blog/depilacja-laserowa-zima/":
+            article["about"] = [
+                {"@type": "Thing", "name": "Laser hair removal"},
+                {"@type": "Thing", "name": "Diode laser"},
+                {"@type": "Thing", "@id": absolute("/technologia/#lumos"),
+                 "name": "Laser diodowy LUMOS"},
+                {"@type": "Thing", "name": "Ultraviolet radiation"},
+            ]
+            article["mentions"] = [
+                {"@type": "Organization", "@id": STUDIO, "name": "VELORA Studio"},
+                {"@type": "City", "name": "Wrocław"},
+            ]
         graph.append(article)
         faq = find_one(page["main"], "div", **{"data-faq-schema": ""})
         if faq:

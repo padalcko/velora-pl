@@ -10,7 +10,7 @@
     "bookingNotice": "Wizyty po wcześniejszym umówieniu."
   },
   "language": "pl",
-  "lastUpdated": "2026-12-11",
+  "lastUpdated": "2026-12-14",
   "pages": [
     {
       "id": "https://velora-studio.pl/#webpage",
@@ -101,17 +101,18 @@
       "markdownUrl": "https://velora-studio.pl/blog/index.md",
       "language": "pl",
       "topics": [
+        "Depilacja laserowa zimą",
         "Dlaczego w VELORA Studio wybraliśmy laser LUMOS? Technologia, doświadczenie i zaufanie",
         "Dlaczego depilacja laserowa nie działa? 7 najczęstszych przyczyn braku efektów",
         "Jedna minuta do personalizacji zabiegu. Jak wykorzystujemy sztuczną inteligencję w depilacji laserowej?",
         "Zabiegi przypominające po depilacji laserowej",
         "Dlaczego depilacja laserowa wymaga serii zabiegów?",
         "Dla kogo jest depilacja laserowa?",
-        "Czym jest depilacja laserowa i jak działa?",
-        "Jak przygotować się do depilacji laserowej?"
+        "Czym jest depilacja laserowa i jak działa?"
       ],
       "relatedPages": [
         "https://velora-studio.pl/blog/depilacja-laserowa-ai-lumos/",
+        "https://velora-studio.pl/blog/depilacja-laserowa-zima/",
         "https://velora-studio.pl/blog/dla-kogo/",
         "https://velora-studio.pl/blog/dlaczego-depilacja-laserowa-nie-dziala/",
         "https://velora-studio.pl/blog/dlaczego-wybralismy-laser-lumos/",
@@ -172,6 +173,65 @@
         "indywidualny dobór parametrów",
         "elektroniczna karta klienta",
         "depilacja laserowa mężczyzn Wrocław"
+      ]
+    },
+    {
+      "id": "https://velora-studio.pl/blog/depilacja-laserowa-zima/#webpage",
+      "type": "article",
+      "title": "Depilacja laserowa zimą – dlaczego warto rozpocząć serię właśnie teraz?",
+      "description": "Dlaczego warto rozpocząć depilację laserową zimą? Poznaj zasady ochrony skóry, pielęgnacji i planowania serii zabiegów przed latem. VELORA Wrocław.",
+      "canonicalUrl": "https://velora-studio.pl/blog/depilacja-laserowa-zima/",
+      "markdownUrl": "https://velora-studio.pl/blog/depilacja-laserowa-zima/index.md",
+      "language": "pl",
+      "topics": [
+        "Spis treści",
+        "W skrócie",
+        "Dlaczego zima jest dobrym okresem na depilację laserową?",
+        "Depilacja laserowa a promieniowanie UV",
+        "Czy zimą również trzeba stosować krem z filtrem SPF?",
+        "Czy warto rozpocząć depilację laserową w grudniu?",
+        "Ile zabiegów depilacji laserowej można wykonać przed latem?",
+        "Co można zyskać, rozpoczynając depilację zimą?"
+      ],
+      "relatedPages": [
+        "https://velora-studio.pl/",
+        "https://velora-studio.pl/blog/",
+        "https://velora-studio.pl/blog/dlaczego-depilacja-laserowa-nie-dziala/",
+        "https://velora-studio.pl/blog/dlaczego-wybralismy-laser-lumos/",
+        "https://velora-studio.pl/blog/ile-zabiegow/",
+        "https://velora-studio.pl/cennik/",
+        "https://velora-studio.pl/kontakt/"
+      ],
+      "datePublished": "2026-12-14",
+      "dateModified": "2026-12-14",
+      "author": {
+        "name": "Swietłana Matwiejewa",
+        "role": "Specjalistka kosmetologii i pielęgnacji skóry",
+        "type": "Person",
+        "url": "https://velora-studio.pl/#swietlana-matwiejewa",
+        "image": "https://velora-studio.pl/assets/swietlana.webp"
+      },
+      "category": "Depilacja laserowa",
+      "keywords": [
+        "depilacja laserowa zimą",
+        "kiedy zacząć depilację laserową",
+        "najlepsza pora roku na depilację laserową",
+        "depilacja laserowa przed latem",
+        "depilacja laserowa w grudniu",
+        "depilacja laserowa w styczniu",
+        "depilacja laserowa a opalanie",
+        "depilacja laserowa a mróz",
+        "depilacja laserowa a solarium",
+        "ile miesięcy trwa depilacja laserowa",
+        "depilacja laserowa zimą Wrocław",
+        "depilacja laserowa LUMOS Wrocław"
+      ],
+      "sources": [
+        "https://www.aad.org/public/cosmetic/hair-removal/laser-hair-removal-faqs",
+        "https://www.mayoclinic.org/tests-procedures/laser-hair-removal/about/pac-20394555",
+        "https://my.clevelandclinic.org/health/treatments/21757-laser-hair-removal",
+        "https://www.aad.org/media/stats-sunscreen",
+        "https://www.who.int/news-room/fact-sheets/detail/ultraviolet-radiation"
       ]
     },
     {

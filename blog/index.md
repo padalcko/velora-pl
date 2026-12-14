@@ -6,6 +6,14 @@ Język: pl
 
 Wiedza o depilacji laserowej dla kobiet i mężczyzn.
 
+## Depilacja laserowa zimą
+
+Dlaczego warto rozpocząć depilację laserową zimą? Poznaj zasady ochrony skóry i planowania serii przed latem.
+
+Swietłana Matwiejewa 14.12.2026
+
+[Czytaj więcej ↗](https://velora-studio.pl/blog/depilacja-laserowa-zima/)
+
 ## Dlaczego w VELORA Studio wybraliśmy laser LUMOS? Technologia, doświadczenie i zaufanie
 
 Poznaj powody wyboru lasera LUMOS przez VELORA Studio. Nowoczesna technologia, ponad trzy lata współpracy z Laser Tech Service oraz wsparcie LTS Market.
